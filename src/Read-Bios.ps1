@@ -69,16 +69,36 @@ if ($table) {
 }
 
 # ---------- the result ----------
-$result = [ordered]@{
-    at        = (Get-Date).ToString('s')
-    board     = [ordered]@{ maker = $maker; product = $product; rev = $(if ($board) { ([string]$board.Version).Trim() } else { '' }) }
-    bios      = [ordered]@{ version = $version; vendor = $(if ($bios) { ([string]$bios.Manufacturer).Trim() } else { '' }); date = $(if ($bios -and $bios.ReleaseDate) { $bios.ReleaseDate.ToString('yyyy-MM-dd') } else { '' }) }
-    firmware  = [string]$env:firmware_type
-    secureBoot = $secure
-    table     = $(if ($table) { [ordered]@{ board = $table.board; versions = @($table.versions); source = $table.source; match = $match; groups = $table.groups } } else { $null })
-    rows      = @($rows)
-    missing   = $missing
-    errors    = @($errors)
+# built step by step: Windows PowerShell 5.1 throws "Argument types do not match" for an [ordered]@{} literal inside
+# $(if ...) in another literal
+function New-Map { New-Object System.Collections.Specialized.OrderedDictionary }
+$boardInfo = New-Map
+$boardInfo['maker'] = $maker; $boardInfo['product'] = $product; $boardInfo['rev'] = ''
+if ($board) { $boardInfo['rev'] = ([string]$board.Version).Trim() }
+$biosInfo = New-Map
+$biosInfo['version'] = $version; $biosInfo['vendor'] = ''; $biosInfo['date'] = ''
+if ($bios) {
+    $biosInfo['vendor'] = ([string]$bios.Manufacturer).Trim()
+    if ($bios.ReleaseDate) { $biosInfo['date'] = ([datetime]$bios.ReleaseDate).ToString('yyyy-MM-dd') }
 }
+$tableInfo = $null
+if ($table) {
+    $tableInfo = New-Map
+    $tableInfo['board'] = [string]$table.board
+    $tableInfo['versions'] = [object[]]@($table.versions)
+    $tableInfo['source'] = [string]$table.source
+    $tableInfo['match'] = $match
+    $tableInfo['groups'] = $table.groups
+}
+$result = New-Map
+$result['at'] = (Get-Date).ToString('s')
+$result['board'] = $boardInfo
+$result['bios'] = $biosInfo
+$result['firmware'] = [string]$env:firmware_type
+$result['secureBoot'] = $secure
+$result['table'] = $tableInfo
+$result['rows'] = [object[]]$rows.ToArray()
+$result['missing'] = $missing
+$result['errors'] = [object[]]$errors.ToArray()
 $json = ConvertTo-Json -InputObject $result -Depth 8 -Compress
 if ($Out) { [IO.File]::WriteAllText($Out, $json, $utf8) } else { $json }
