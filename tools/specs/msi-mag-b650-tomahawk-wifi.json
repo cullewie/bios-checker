@@ -1,0 +1,169 @@
+{
+ "board": "MAG B650 TOMAHAWK WIFI (MS-7D75)",
+ "aliases": [
+  "MAG B650 TOMAHAWK WIFI"
+ ],
+ "maker": "MSI",
+ "versions": [
+  "1.Q0"
+ ],
+ "source": "MSI BIOS 7D75v1Q (IFR)",
+ "note": "AMD variables (AOD, CBS) only plus single-copy MSI Setup settings. MSI OC menu settings (EXPO, DRAM, CPU) exist in three copies per CPU family; added after an MSI NVRAM sample.",
+ "vars": {
+  "AOD": {
+   "name": "AodSetupRpl",
+   "guid": "5ED15DC0-EDEF-4161-9151-6014C4CC630C"
+  },
+  "CBS": {
+   "name": "AmdSetupRPL",
+   "guid": "3A997502-647A-4C82-998E-52EF9486A247"
+  },
+  "SETUP": {
+   "name": "Setup",
+   "guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9"
+  }
+ },
+ "rows": [
+  {
+   "group": "1-RAM",
+   "var": "AOD",
+   "off": "0094",
+   "prompt": "Infinity Fabric Frequency and Dividers",
+   "name": "Infinity Fabric Frequency"
+  },
+  {
+   "group": "1-RAM",
+   "var": "AOD",
+   "off": "0096",
+   "prompt": "UCLK DIV1 MODE"
+  },
+  {
+   "group": "1-RAM",
+   "var": "CBS",
+   "off": "026C",
+   "prompt": "Memory Context Restore"
+  },
+  {
+   "group": "1-RAM",
+   "var": "AOD",
+   "off": "0093",
+   "prompt": "Power Down Enable"
+  },
+  {
+   "group": "1-RAM",
+   "var": "AOD",
+   "off": "01B2",
+   "prompt": "DDR5 Nitro Mode"
+  },
+  {
+   "group": "2-CPU",
+   "var": "AOD",
+   "off": "009A",
+   "prompt": "Precision Boost Overdrive"
+  },
+  {
+   "group": "2-CPU",
+   "var": "AOD",
+   "off": "009B",
+   "prompt": "PBO Limits"
+  },
+  {
+   "group": "2-CPU",
+   "var": "AOD",
+   "off": "00AD",
+   "prompt": "CPU Boost Clock Override"
+  },
+  {
+   "group": "2-CPU",
+   "var": "AOD",
+   "off": "00AE",
+   "prompt": "Max CPU Boost Clock Override(+)",
+   "fmt": "plusmhz"
+  },
+  {
+   "group": "2-CPU",
+   "var": "AOD",
+   "off": "00B6",
+   "prompt": "Curve Optimizer"
+  },
+  {
+   "group": "3-Auto",
+   "var": "CBS",
+   "off": "0029",
+   "prompt": "Global C-state Control"
+  },
+  {
+   "group": "3-Auto",
+   "var": "CBS",
+   "off": "02DE",
+   "prompt": "Power Supply Idle Control"
+  },
+  {
+   "group": "3-Auto",
+   "var": "CBS",
+   "off": "03DE",
+   "prompt": "Latency Under Load (LUL)"
+  },
+  {
+   "group": "3-Auto",
+   "var": "CBS",
+   "off": "0035",
+   "prompt": "SMT Control"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "SETUP",
+   "off": "0012",
+   "prompt": "Security Device Support"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "SETUP",
+   "off": "002F",
+   "prompt": "AMD fTPM Switch"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "SETUP",
+   "off": "0222",
+   "prompt": "CSM Support"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "CBS",
+   "off": "003D",
+   "prompt": "IOMMU"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "01F5",
+   "prompt": "Above 4G memory/Crypto Currency mining",
+   "name": "Above 4G memory"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "01F6",
+   "prompt": "Re-Size BAR Support"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "022D",
+   "prompt": "Boot mode select"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "02B1",
+   "prompt": "ErP Ready"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "CBS",
+   "off": "0485",
+   "prompt": "Pluton Attribute Control"
+  }
+ ]
+}
