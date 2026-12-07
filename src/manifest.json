@@ -13,8 +13,8 @@
   },
   {
    "path": "Read-Bios.ps1",
-   "size": 5458,
-   "sha256": "b443b83f37fe78593987a0dfdd0f99ae5ed7ce601910b7acee5bece5bd2fae5d"
+   "size": 5606,
+   "sha256": "26a62d26f3730c82434e6cf6adbe792f331f12842ba2f218042144136323d8a5"
   },
   {
    "path": "Send-Bios.ps1",
@@ -40,6 +40,11 @@
    "path": "tables/asus-rog-strix-x870-a-gaming-wifi.json",
    "size": 19381,
    "sha256": "a021e8aaf45aad56887cf9e4b65de7328b482dfb4e4d897292f4d964b0e0dfdf"
+  },
+  {
+   "path": "tables/msi-mag-b650-tomahawk-wifi.json",
+   "size": 8397,
+   "sha256": "481e171dde5e73d89124f41d4da9de4ed38dcab6492a5591529ddc79fa104a1f"
   },
   {
    "path": "web/app.js",

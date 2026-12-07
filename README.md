@@ -15,6 +15,7 @@ Başlat menüsüne **cullewie's BIOS checker** eklenir.
 | Anakart | BIOS | Ayar listesi |
 |---|---|---|
 | ASUS ROG STRIX X870-A GAMING WIFI | 2503, 2604 | [cs2-bios-settings](https://github.com/cullewie/cs2-bios-settings) |
+| MSI MAG B650 TOMAHAWK WIFI | 1.Q0 (7D75v1Q) | BIOS dosyasının IFR'si; yalnız AMD ayarları ve tek kopyalı MSI ayarları |
 
 Listede olmayan kartta pencere anakartı ve BIOS sürümünü gösterir; ayar listesi görünmez.
 

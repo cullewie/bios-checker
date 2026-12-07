@@ -31,7 +31,8 @@ try { $secure = [bool](Confirm-SecureBootUEFI) } catch { }
 $tables = @(foreach ($f in @(Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot 'tables') -Filter '*.json' -File -ErrorAction SilentlyContinue)) {
     try { [IO.File]::ReadAllText($f.FullName, $utf8) | ConvertFrom-Json } catch { $errors.Add("table $($f.Name): $($_.Exception.Message)") }
 })
-$table = $tables | Where-Object { $_.board -eq $product } | Select-Object -First 1
+# a table names the board as WMI gives it ("board"), and other forms the same board is reported in ("aliases")
+$table = $tables | Where-Object { $_.board -eq $product -or @($_.aliases) -contains $product } | Select-Object -First 1
 $match = 'none'
 if ($table) { $match = if (@($table.versions) -contains $version) { 'exact' } else { 'size' } }
 elseif ($product) { $errors.Add("no table for board '$product' (BIOS $version)") }
