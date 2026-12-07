@@ -43,8 +43,8 @@
   },
   {
    "path": "web/app.js",
-   "size": 14751,
-   "sha256": "ed65fa5fb0b65e00c80e7b7b3da09083dc9985aef334a4daeafb8c0aeaabe3a7"
+   "size": 14596,
+   "sha256": "c7f61bb373412ee4530c66b7cd4d9d076622e9cad627fefc4df20fdd6bde3804"
   },
   {
    "path": "web/cullewie.ico",
@@ -53,8 +53,8 @@
   },
   {
    "path": "web/index.html",
-   "size": 6868,
-   "sha256": "d98565d0363dcb23a6d4bc945a95fea47dba2eb1cc0ad33fbd68e601829bb734"
+   "size": 6500,
+   "sha256": "1f26708e828d6b47b24b8480015fcfcf5653b7378eaeb6e64b1b4c00ddd87311"
   }
  ]
 }

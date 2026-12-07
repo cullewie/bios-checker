@@ -157,9 +157,6 @@ function head() {
   return `<div class="head">${logoShader(58)}<div class="tx"><h1>${esc(name)}</h1><div class="sub">${esc(sub)}</div></div>
     <div class="btns">${btn('again', 'Yenile')}</div></div>`;
 }
-function footer() {
-  return `<div class="foot"><span class="live"></span><span>Yalnız okunur: BIOS'a hiçbir şey yazılmaz.</span></div>`;
-}
 function render() {
   if (!R) { loading(); return; }
   const t = R.table, rows = R.rows || [];
@@ -182,7 +179,7 @@ function render() {
     }).join('');
     body = `${notes}<div class="card list" id="list">${list}</div>`;
   }
-  $('screen').innerHTML = head() + body + footer();
+  $('screen').innerHTML = head() + body;
   $('again').onclick = () => { R = null; render(); post({ cmd: 'read' }); if (!wv) setTimeout(demo, 600); };
   document.querySelectorAll('.row').forEach(e => e.onclick = () => e.classList.toggle('open'));
 }
