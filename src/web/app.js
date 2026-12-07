@@ -199,7 +199,7 @@ function render() {
     }).join('') || `<div class="empty"><p>${view === 'diff' ? 'Farklı ayar yok. Hepsi hedefte.' : 'Gösterilecek ayar yok.'}</p></div>`;
     body = `${notes}<div class="bar">
         <span class="chip ok"><i></i>${ok} ayar hedefte</span>${diff ? `<span class="chip diff"><i></i>${diff} farklı</span>` : ''}${opt ? `<span class="chip opt"><i></i>${opt} isteğe bağlı farklı</span>` : ''}
-        <div class="seg"><button data-v="all" class="${view === 'all' ? 'on' : ''}">Tümü</button><button data-v="diff" class="${view === 'diff' ? 'on' : ''}">Farklı olanlar</button></div>${fans.length ? `<div class="seg fan"><button data-f class="${fan ? 'on' : ''}">Fan eğrisi</button></div>` : ''}</div>
+        <div class="seg"><button data-v="all" class="${view === 'all' ? 'on' : ''}">Tümü</button><button data-v="diff" class="${view === 'diff' ? 'on' : ''}">Farklı olanlar</button></div></div>
       <div class="card list" id="list">${list}</div>`;
   }
   $('screen').innerHTML = head() + body + footer();
