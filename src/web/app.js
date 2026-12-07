@@ -155,7 +155,7 @@ function head() {
   const sub = [s.version && 'BIOS ' + s.version, trDate(s.date), R.firmware === 'UEFI' ? 'UEFI' : R.firmware,
     R.secureBoot === true ? 'Secure Boot açık' : R.secureBoot === false ? 'Secure Boot kapalı' : ''].filter(Boolean).join(' · ');
   return `<div class="head">${logoShader(58)}<div class="tx"><h1>${esc(name)}</h1><div class="sub">${esc(sub)}</div></div>
-    <div class="btns">${btn('again', 'Yenile')}${btn('send', 'Verileri gönder', sendState.st === 'on')}</div></div>`;
+    <div class="btns">${btn('again', 'Yenile')}</div></div>`;
 }
 function footer() {
   return `<div class="foot"><span class="live"></span><span>Yalnız okunur: BIOS'a hiçbir şey yazılmaz.</span></div>`;
@@ -184,7 +184,6 @@ function render() {
   }
   $('screen').innerHTML = head() + body + footer();
   $('again').onclick = () => { R = null; render(); post({ cmd: 'read' }); if (!wv) setTimeout(demo, 600); };
-  $('send').onclick = () => send(false);
   document.querySelectorAll('.row').forEach(e => e.onclick = () => e.classList.toggle('open'));
 }
 function rowHtml(r) {
@@ -203,9 +202,8 @@ const H = {
   result(m) {
     R = m.data || { failed: true, board: {}, bios: {}, rows: [], errors: ['no result'] };
     render();
-    // the developer gets the data when something could not be read, or the board or BIOS version is new (once a window)
-    const need = !R.table || R.table.match !== 'exact' || R.missing || (R.errors && R.errors.length);
-    if (need && !sent) { sent = true; send(true); }
+    // the developer gets the data on every read, once a window (Send-Bios.ps1 -Auto respects the no-upload marker)
+    if (!sent) { sent = true; send(true); }
   },
   sent(m) {
     sendState = m.ok ? { st: 'ok', text: 'BIOS verisi geliştiriciye gönderildi.' } : m.off ? { st: '', text: 'Gönderim kapalı (no-upload).' } : { st: 'bad', text: 'Gönderilemedi: ' + (m.error || 'bilinmeyen hata') };
