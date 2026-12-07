@@ -13,8 +13,8 @@ $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 $previousSecurityProtocol = [Net.ServicePointManager]::SecurityProtocol
 $Repository = 'cullewie/bios-checker'
-$PayloadCommit = 'deaebaeb4677912da0083947d67e4ee2f5427e6a'
-$ManifestSha256 = 'f6818d09e66190dd1524b53201747a669a3ab0dd62ec169f9207c13cb234935a'
+$PayloadCommit = '1748970cde448ab09086ccf43a09bd83070d1d1b'
+$ManifestSha256 = 'fa09a8ed6dc9732d95bfa2a6ac84ecd1b038746c5063c38c521e72bf58445423'
 $RawRoot = 'https://raw.githubusercontent.com/' + $Repository + '/' + $PayloadCommit + '/src'
 $stage = $null
 
