@@ -175,7 +175,9 @@ function render() {
   if (!R) { loading(); return; }
   const t = R.table, rows = (R.rows || []).map(r => ({ ...r, st: state(r) }));
   let body = '';
-  if (!t) {
+  if (R.failed) {
+    body = `<div class="card empty">${logoShader(72)}<h2>BIOS okunamadı</h2><p>Pencereyi kapatıp yönetici olarak yeniden açın. Yine olmazsa Yenile'ye basın.</p></div>`;
+  } else if (!t) {
     body = `<div class="card empty">${logoShader(72)}<h2>Bu kart için ayar tablosu yok</h2>
       <p>${esc([R.board?.maker, R.board?.product].filter(Boolean).join(' '))}${R.bios?.version ? ', BIOS ' + esc(R.bios.version) : ''} henüz desteklenmiyor.
       BIOS verisi geliştiriciye gönderilir; bu kartın tablosu eklenince ayarlar burada görünür.</p></div>`;
@@ -228,7 +230,7 @@ function send(auto) {
 }
 const H = {
   result(m) {
-    R = m.data || { board: {}, bios: {}, rows: [], errors: ['no result'] };
+    R = m.data || { failed: true, board: {}, bios: {}, rows: [], errors: ['no result'] };
     render();
     // the developer gets the data when something could not be read, or the board or BIOS version is new (once a window)
     const need = !R.table || R.table.match !== 'exact' || R.missing || (R.errors && R.errors.length);

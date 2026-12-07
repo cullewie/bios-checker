@@ -13,8 +13,8 @@
   },
   {
    "path": "Read-Bios.ps1",
-   "size": 4919,
-   "sha256": "a60f6fb75188b66b8ed82699ee66fcf89acd9b8461356cab69511ef692306117"
+   "size": 5493,
+   "sha256": "af7d779082ac1937d7e40ddde812b17edf94b6c143fe82980bbd099347867672"
   },
   {
    "path": "Send-Bios.ps1",
@@ -43,8 +43,8 @@
   },
   {
    "path": "web/app.js",
-   "size": 17524,
-   "sha256": "f41bc9d27b4bb6019c895e25f457a5daecc5219afef444d45cef95aad9d9885d"
+   "size": 17738,
+   "sha256": "ec9eb5ee162455f468631930322df62bd44c54f11d3e053b57994ae09bf4c04c"
   },
   {
    "path": "web/cullewie.ico",
