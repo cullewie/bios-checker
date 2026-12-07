@@ -1,5 +1,5 @@
 // cullewie's BIOS checker: the page. Checker.ps1 sends Read-Bios.ps1's result ({type:'result', data}); this page
-// compares each setting with its target and names the values. In a browser without the window (no chrome.webview)
+// names each setting's value (option names come from the board table). In a browser without the window (no chrome.webview)
 // it shows window.DEMO, if a preview set it.
 'use strict';
 const $ = (id) => document.getElementById(id);
@@ -126,8 +126,6 @@ function bgFrame(now) {
 requestAnimationFrame(bgFrame);
 
 // ---------- values ----------
-const OKI = '<svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#4caf7a"/><path d="M4.6 8.2l2.2 2.2 4.6-4.7" fill="none" stroke="#0e1a12" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const WRI = '<svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#f0a64a"/><path d="M8 4.2v4.6M8 11.2v.2" stroke="#1d1305" stroke-width="1.9" stroke-linecap="round"/></svg>';
 const INFO = '<svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="7.2" fill="none" stroke="#78C6F0" stroke-width="1.4"/><path d="M8 7.2v4M8 4.8v.2" stroke="#78C6F0" stroke-width="1.6" stroke-linecap="round"/></svg>';
 function fmtVal(r, raw) {
   const n = r.names && r.names[String(raw)];
@@ -143,19 +141,10 @@ function fmtVal(r, raw) {
     default: return 'değer ' + raw;
   }
 }
-// ok: the target · alt: another value that is fine too (Auto) · opt: optional, a different value is no warning ·
-// mine: personal (fan curve) · diff: not the target
-function state(r) {
-  if (r.raw === r.target) return 'ok';
-  if (r.alt && r.alt.includes(r.raw)) return 'alt';
-  if (r.check === 'opt') return 'opt';
-  if (r.check === 'mine') return 'mine';
-  return 'diff';
-}
 const trDate = (d) => { if (!d) return ''; const x = new Date(d + 'T00:00:00'); return isNaN(x) ? d : x.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' }); };
 
 // ---------- screens ----------
-let R = null, view = 'all', fan = false, sendState = { st: '', text: '' }, sent = false;
+let R = null, sendState = { st: '', text: '' }, sent = false;
 function btn(id, label, off) { return `<div class="rimbox go${off ? ' off' : ''}" id="${id}"><div class="rimbg edge"></div><div class="inner">${label}</div></div>`; }
 function loading() {
   $('screen').innerHTML = `<div class="wait">${logoShader(112)}<p>BIOS okunuyor <span class="dots"><i></i><i></i><i></i></span></p></div>`;
@@ -173,7 +162,7 @@ function footer() {
 }
 function render() {
   if (!R) { loading(); return; }
-  const t = R.table, rows = (R.rows || []).map(r => ({ ...r, st: state(r) }));
+  const t = R.table, rows = R.rows || [];
   let body = '';
   if (R.failed) {
     body = `<div class="card empty">${logoShader(72)}<h2>BIOS okunamadı</h2><p>Pencereyi kapatıp yönetici olarak yeniden açın. Yine olmazsa Yenile'ye basın.</p></div>`;
@@ -184,41 +173,23 @@ function render() {
   } else if (!rows.length) {
     body = `<div class="card empty"><h2>BIOS ayarları okunamadı</h2><p>Pencereyi yönetici olarak açın. Ayrıntı geliştiriciye gönderilir.</p></div>`;
   } else {
-    const main = rows.filter(r => r.check !== 'mine'), fans = rows.filter(r => r.check === 'mine');
-    const n = (k) => main.filter(r => r.st === k).length;
-    const ok = n('ok') + n('alt'), diff = n('diff'), opt = n('opt');
     let notes = '';
-    if (t.match === 'size') notes += `<div class="card note info">${INFO}<div>BIOS ${esc(R.bios.version)} listede yok (${esc(t.versions.join(', '))}). Ayar değişkenlerinin boyutu aynı, bu yüzden aynı yerler okundu. Farklı görünen bir değeri BIOS menüsünden doğrula.</div></div>`;
+    if (t.match === 'size') notes += `<div class="card note info">${INFO}<div>BIOS ${esc(R.bios.version)} listede yok (${esc(t.versions.join(', '))}). Ayar değişkenlerinin boyutu aynı, bu yüzden aynı yerler okundu. Tuhaf görünen bir değeri BIOS menüsünden doğrula.</div></div>`;
     if (R.missing) notes += `<div class="card note info">${INFO}<div>${R.missing} ayar okunamadı ve listede yok. Ayrıntı geliştiriciye gönderilir.</div></div>`;
-    const show = rows.filter(r => (fan || r.check !== 'mine') && (view === 'all' || r.st === 'diff' || r.st === 'opt' || (fan && r.st === 'mine')));
-    const groups = Object.keys(t.groups || {});
-    const list = groups.map(g => {
-      const rs = show.filter(r => r.group === g); if (!rs.length) return '';
-      const gd = rs.filter(r => r.st === 'diff').length;
-      return `<div class="grp"><h3>${esc(t.groups[g])} <em>${gd ? gd + ' farklı' : ''}</em></h3>${rs.map(rowHtml).join('')}</div>`;
-    }).join('') || `<div class="empty"><p>${view === 'diff' ? 'Farklı ayar yok. Hepsi hedefte.' : 'Gösterilecek ayar yok.'}</p></div>`;
-    body = `${notes}<div class="bar">
-        <span class="chip ok"><i></i>${ok} ayar hedefte</span>${diff ? `<span class="chip diff"><i></i>${diff} farklı</span>` : ''}${opt ? `<span class="chip opt"><i></i>${opt} isteğe bağlı farklı</span>` : ''}
-        <div class="seg"><button data-v="all" class="${view === 'all' ? 'on' : ''}">Tümü</button><button data-v="diff" class="${view === 'diff' ? 'on' : ''}">Farklı olanlar</button></div></div>
-      <div class="card list" id="list">${list}</div>`;
+    const list = Object.keys(t.groups || {}).map(g => {
+      const rs = rows.filter(r => r.group === g); if (!rs.length) return '';
+      return `<div class="grp"><h3>${esc(t.groups[g])}</h3>${rs.map(rowHtml).join('')}</div>`;
+    }).join('');
+    body = `${notes}<div class="card list" id="list">${list}</div>`;
   }
   $('screen').innerHTML = head() + body + footer();
   $('again').onclick = () => { R = null; render(); post({ cmd: 'read' }); if (!wv) setTimeout(demo, 600); };
   $('send').onclick = () => send(false);
-  document.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { view = b.dataset.v; render(); });
-  document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { fan = !fan; render(); });
   document.querySelectorAll('.row').forEach(e => e.onclick = () => e.classList.toggle('open'));
 }
 function rowHtml(r) {
-  const cur = fmtVal(r, r.raw), tgt = r.fmt === 'opt' ? r.targetText : fmtVal(r, r.target);
-  let small = '';
-  if (r.st === 'alt') small = 'kabul edilir';
-  else if (r.st === 'diff') small = 'hedef ' + tgt;
-  else if (r.st === 'opt') small = 'hedef ' + tgt + ' · isteğe bağlı';
-  else if (r.st === 'mine') small = 'hedef ' + tgt + ' · kişisel';
-  const ic = r.st === 'ok' || r.st === 'alt' ? OKI : r.st === 'diff' ? WRI : '<i></i>';
-  return `<div class="row ${r.st}"><div class="nm">${esc(r.name)}</div><div class="val"><b>${esc(cur)}</b>${small ? `<small>${esc(small)}</small>` : ''}</div><div class="st">${ic}</div>
-    <div class="more"><b>BIOS menüsü:</b> ${esc(r.menu)}${r.note ? `<br><b>Not:</b> ${esc(r.note)}` : ''}</div></div>`;
+  return `<div class="row"><div class="nm">${esc(r.name)}</div><div class="val"><b>${esc(fmtVal(r, r.raw))}</b></div>
+    <div class="more"><b>BIOS menüsü:</b> ${esc(r.menu)}</div></div>`;
 }
 
 // ---------- sending ----------
