@@ -1,0 +1,637 @@
+{
+ "schemaVersion": 2,
+ "board": "H410M H V3",
+ "aliases": [],
+ "maker": "Gigabyte",
+ "versions": [
+  "F6"
+ ],
+ "source": "Gigabyte BIOS F6 (IFR)",
+ "groups": {
+  "1-RAM": "Bellek",
+  "2-CPU": "İşlemci",
+  "4-FACEIT": "FACEIT",
+  "5-Sistem": "Sistem"
+ },
+ "vars": {
+  "SETUP": {
+   "name": "Setup",
+   "guid": "{EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9}",
+   "size": 3971
+  },
+  "CPU": {
+   "name": "CpuSetup",
+   "guid": "{B08F97FF-E6E8-4193-A997-5E9E9B0ADB32}",
+   "size": 983
+  },
+  "SA": {
+   "name": "SaSetup",
+   "guid": "{72C5E28C-7783-43A1-8767-FAD73FCCAFA4}",
+   "size": 961
+  }
+ },
+ "rows": [
+  {
+   "group": "1-RAM",
+   "menu": "M.I.T. > Advanced Frequency Settings",
+   "name": "Extreme Memory Profile(X.M.P.)",
+   "var": "SETUP",
+   "off": "0AD5",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Profile1",
+    "2": "Profile2"
+   }
+  },
+  {
+   "group": "1-RAM",
+   "menu": "M.I.T. > Advanced Memory Settings",
+   "name": "Memory Enhancement Settings",
+   "var": "SETUP",
+   "off": "0ADF",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Enhanced Stability",
+    "1": "Normal",
+    "2": "Enhanced Performance",
+    "3": "High Frequency",
+    "4": "High Density",
+    "5": "DDR-4500+",
+    "15": "Relax OC",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "1-RAM",
+   "menu": "M.I.T. > Advanced Memory Settings",
+   "name": "Channel Interleaving",
+   "var": "SETUP",
+   "off": "0AED",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Enabled",
+    "2": "Disabled"
+   }
+  },
+  {
+   "group": "1-RAM",
+   "menu": "M.I.T. > Advanced Memory Settings",
+   "name": "Rank Interleaving",
+   "var": "SETUP",
+   "off": "0AEE",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Enabled",
+    "2": "Disabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "Intel(R) Turbo Boost Technology",
+   "var": "SETUP",
+   "off": "0A30",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "Turbo Power Limits",
+   "var": "SETUP",
+   "off": "0AA0",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "POR",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "Hyper-Threading Technology",
+   "var": "SETUP",
+   "off": "0A8E",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "Intel(R) Speed Shift Technology",
+   "var": "SETUP",
+   "off": "0A99",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "CPU EIST Function",
+   "var": "SETUP",
+   "off": "0A97",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "C-States Control",
+   "var": "SETUP",
+   "off": "0A8F",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "CPU Enhanced Halt(C1E)",
+   "var": "SETUP",
+   "off": "0A90",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "C3 State Support",
+   "var": "SETUP",
+   "off": "0A91",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "C6/C7 State Support",
+   "var": "SETUP",
+   "off": "0A92",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "C8 State Support",
+   "var": "SETUP",
+   "off": "0A93",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "C10 State Support",
+   "var": "SETUP",
+   "off": "0A94",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "Package C State limit",
+   "var": "SETUP",
+   "off": "0A95",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "C0/C1",
+    "1": "C2",
+    "2": "C3",
+    "3": "C6",
+    "4": "C7",
+    "5": "C7s",
+    "6": "C8",
+    "7": "C9",
+    "8": "C10",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "Race To Halt (RTH)",
+   "var": "SETUP",
+   "off": "0A9B",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "Energy Efficient Turbo",
+   "var": "SETUP",
+   "off": "0A9A",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "Ring to Core offset (Down Bin)",
+   "var": "SETUP",
+   "off": "0A9E",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "Frequency Clipping TVB",
+   "var": "SETUP",
+   "off": "0AA1",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "Voltage reduction initiated TVB",
+   "var": "SETUP",
+   "off": "0AA2",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "CPU Thermal Monitor",
+   "var": "SETUP",
+   "off": "0A96",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "Hardware Prefetcher",
+   "var": "SETUP",
+   "off": "0A9C",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Frequency Settings > Advanced CPU Settings",
+   "name": "Adjacent Cache Line Prefetch",
+   "var": "SETUP",
+   "off": "0A9D",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced Voltage Settings > Advanced Power Settings",
+   "name": "CPU Internal AC/DC Load line",
+   "var": "SETUP",
+   "off": "0E7B",
+   "size": 2,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Extreme",
+    "2": "Turbo",
+    "3": "Performance",
+    "4": "Power Saving"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "CPU - Power Management Control >   View/Configure CPU Lock Options",
+   "name": "CFG Lock",
+   "var": "CPU",
+   "off": "0043",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "4-FACEIT",
+   "menu": "CPU Configuration",
+   "name": "Intel (VMX) Virtualization Technology",
+   "var": "CPU",
+   "off": "00B9",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "4-FACEIT",
+   "menu": "Setup > Chipset",
+   "name": "VT-d",
+   "var": "SA",
+   "off": "00D2",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "4-FACEIT",
+   "menu": "Peripherals > Trusted Computing",
+   "name": "Security Device Support",
+   "var": "SETUP",
+   "off": "0011",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disable",
+    "1": "Enable"
+   }
+  },
+  {
+   "group": "4-FACEIT",
+   "menu": "Setup > BIOS",
+   "name": "CSM Support",
+   "var": "SETUP",
+   "off": "0F43",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Power > Power",
+   "name": "Platform Power Management",
+   "var": "SETUP",
+   "off": "003C",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Power > Power",
+   "name": "PEG ASPM",
+   "var": "SETUP",
+   "off": "003D",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Power > Power",
+   "name": "PCH ASPM",
+   "var": "SETUP",
+   "off": "003E",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Power > Power",
+   "name": "DMI ASPM",
+   "var": "SETUP",
+   "off": "003F",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Setup > Chipset",
+   "name": "Above 4G Decoding",
+   "var": "SETUP",
+   "off": "0046",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Setup > Chipset",
+   "name": "Re-Size BAR Support",
+   "var": "SETUP",
+   "off": "0F76",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Auto"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Setup > Peripherals",
+   "name": "Initial Display Output",
+   "var": "SETUP",
+   "off": "0F04",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "IGFX",
+    "1": "PCIe 1 Slot"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Setup > Chipset",
+   "name": "Internal Graphics",
+   "var": "SA",
+   "off": "010D",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "2": "Auto"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Power & Performance > GT - Power Management Control",
+   "name": "RC6(Render Standby)",
+   "var": "SA",
+   "off": "0036",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Setup > BIOS",
+   "name": "Fast Boot",
+   "var": "SETUP",
+   "off": "0002",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disable Link",
+    "1": "Enabled",
+    "2": "Ultra Fast"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Setup > BIOS",
+   "name": "Windows 10 Features",
+   "var": "SETUP",
+   "off": "0F4E",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Other OS",
+    "1": "Windows 10",
+    "2": "Windows 10 WHQL"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Power > Power",
+   "name": "ErP",
+   "var": "SETUP",
+   "off": "0EFD",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Power > Power",
+   "name": "Power Loading",
+   "var": "SETUP",
+   "off": "0F80",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Disabled",
+    "2": "Enabled"
+   }
+  }
+ ]
+}
