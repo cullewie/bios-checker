@@ -1,0 +1,649 @@
+{
+ "schemaVersion": 2,
+ "board": "A520M-A PRO (MS-7C96)",
+ "aliases": [
+  "A520M-A PRO"
+ ],
+ "maker": "MSI",
+ "versions": [
+  "1.L1"
+ ],
+ "source": "MSI BIOS 7C96v1L1 (IFR)",
+ "groups": {
+  "1-RAM": "Bellek",
+  "2-CPU": "İşlemci",
+  "4-FACEIT": "FACEIT",
+  "5-Sistem": "Sistem"
+ },
+ "vars": {
+  "SETUP": {
+   "name": "Setup",
+   "guid": "{EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9}",
+   "size": 1655
+  },
+  "CBS": {
+   "name": "AmdSetup",
+   "guid": "{3A997502-647A-4C82-998E-52EF9486A247}",
+   "size": 1553
+  }
+ },
+ "rows": [
+  {
+   "group": "1-RAM",
+   "menu": "Setup > Overclocking",
+   "name": "A-XMP",
+   "var": "SETUP",
+   "off": "0144",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Profile 1",
+    "2": "Profile 2"
+   }
+  },
+  {
+   "group": "1-RAM",
+   "menu": "Overclocking > Advanced CPU Configuration",
+   "name": "DRAM Frequency (MT/s)",
+   "var": "SETUP",
+   "off": "0142",
+   "size": 2,
+   "fmt": "num"
+  },
+  {
+   "group": "1-RAM",
+   "menu": "DRAM Timing Configuration > Accept",
+   "name": "Memory Clock Speed",
+   "var": "CBS",
+   "off": "00D5",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "24": "800MHz",
+    "28": "933MHz",
+    "32": "1067MHz",
+    "36": "1200MHz",
+    "40": "1333MHz",
+    "41": "1367MHz",
+    "42": "1400MHz",
+    "43": "1433MHz",
+    "44": "1467MHz",
+    "45": "1500MHz",
+    "46": "1533MHz",
+    "47": "1567MHz",
+    "48": "1600MHz",
+    "49": "1633MHz",
+    "50": "1667MHz",
+    "51": "1700MHz",
+    "52": "1733MHz",
+    "53": "1767MHz",
+    "54": "1800MHz",
+    "55": "1833MHz",
+    "56": "1867MHz",
+    "57": "1900MHz",
+    "58": "1933MHz",
+    "59": "1967MHz",
+    "60": "2000MHz",
+    "61": "2033MHz",
+    "62": "2067MHz",
+    "63": "2100MHz",
+    "64": "2133MHZ",
+    "65": "2167MHZ",
+    "66": "2200MHZ",
+    "67": "2233MHZ",
+    "68": "2267MHZ",
+    "69": "2300MHZ",
+    "70": "2333MHZ",
+    "71": "2367MHZ",
+    "72": "2400MHZ",
+    "73": "2433MHZ",
+    "74": "2467MHZ",
+    "75": "2500MHZ",
+    "76": "2550MHZ",
+    "77": "2600MHZ",
+    "78": "2650MHZ",
+    "79": "2700MHZ",
+    "80": "2750MHZ",
+    "81": "2800MHZ",
+    "82": "2850MHZ",
+    "83": "2900MHZ",
+    "84": "2950MHZ",
+    "85": "3000MHZ",
+    "86": "3050MHZ",
+    "87": "3100MHZ",
+    "88": "3150MHZ",
+    "89": "3200MHZ",
+    "90": "3250MHZ",
+    "91": "3300MHZ",
+    "92": "3350MHZ",
+    "93": "3400MHZ",
+    "94": "3450MHZ",
+    "95": "3500MHZ",
+    "96": "3550MHZ",
+    "97": "3600MHZ",
+    "98": "3650MHZ",
+    "99": "3700MHZ",
+    "100": "3750MHZ",
+    "101": "3800MHZ",
+    "102": "3850MHZ",
+    "103": "3900MHZ",
+    "104": "3950MHZ",
+    "105": "4000MHZ",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "1-RAM",
+   "menu": "NBIO Common Options > XFR Enhancement",
+   "name": "FCLK Frequency",
+   "var": "CBS",
+   "off": "0152",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "667MHz",
+    "1": "800MHz",
+    "2": "933MHz",
+    "3": "1067MHz",
+    "4": "1200MHz",
+    "5": "1333MHz",
+    "6": "1367MHz",
+    "7": "1400MHz",
+    "8": "1433MHz",
+    "9": "1467MHz",
+    "10": "1500MHz",
+    "11": "1533MHz",
+    "12": "1567MHz",
+    "13": "1600MHz",
+    "14": "1633MHz",
+    "15": "1667MHz",
+    "16": "1700MHz",
+    "17": "1733MHz",
+    "18": "1767MHz",
+    "19": "1800MHz",
+    "20": "1833MHz",
+    "21": "1867MHz",
+    "22": "1900MHz",
+    "23": "1933MHz",
+    "24": "1967MHz",
+    "25": "2000MHz",
+    "26": "2033MHz",
+    "27": "2067MHz",
+    "28": "2100MHz",
+    "29": "2133MHZ",
+    "30": "2167MHZ",
+    "31": "2200MHZ",
+    "32": "2233MHZ",
+    "33": "2267MHZ",
+    "34": "2300MHZ",
+    "35": "2333MHZ",
+    "36": "2367MHZ",
+    "37": "2400MHZ",
+    "38": "2433MHZ",
+    "39": "2467MHZ",
+    "40": "2500MHZ",
+    "41": "2550MHZ",
+    "42": "2600MHZ",
+    "43": "2650MHZ",
+    "44": "2700MHZ",
+    "45": "2750MHZ",
+    "46": "2800MHZ",
+    "47": "2850MHZ",
+    "48": "2900MHZ",
+    "49": "2950MHZ",
+    "50": "3000MHZ",
+    "51": "3050MHZ",
+    "52": "3100MHZ",
+    "53": "3150MHZ",
+    "54": "3200MHZ",
+    "55": "3250MHZ",
+    "56": "3300MHZ",
+    "57": "3350MHZ",
+    "58": "3400MHZ",
+    "59": "3450MHZ",
+    "60": "3500MHZ",
+    "61": "3550MHZ",
+    "62": "3600MHZ",
+    "63": "3650MHZ",
+    "64": "3700MHZ",
+    "65": "3750MHZ",
+    "66": "3800MHZ",
+    "67": "3850MHZ",
+    "68": "3900MHZ",
+    "69": "3950MHZ",
+    "70": "4000MHZ",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "1-RAM",
+   "menu": "NBIO Common Options > XFR Enhancement",
+   "name": "UCLK DIV1 MODE",
+   "var": "CBS",
+   "off": "0155",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "UCLK==MEMCLK/2",
+    "1": "UCLK==MEMCLK",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "1-RAM",
+   "menu": "DDR4 Common Options > DRAM Controller Configuration",
+   "name": "Gear Down Mode",
+   "var": "CBS",
+   "off": "0102",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "1-RAM",
+   "menu": "DRAM Controller Configuration > DRAM Power Options",
+   "name": "Power Down Enable",
+   "var": "CBS",
+   "off": "0103",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "1-RAM",
+   "menu": "DDR4 Common Options > DRAM Controller Configuration",
+   "name": "Cmd2T",
+   "var": "CBS",
+   "off": "0101",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "1T",
+    "1": "2T",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "1-RAM",
+   "menu": "Setup > Overclocking",
+   "name": "Memory Fast Boot",
+   "var": "SETUP",
+   "off": "014C",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "Core Performance Boost",
+   "var": "CBS",
+   "off": "0023",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "XFR Enhancement > Accepted",
+   "name": "Precision Boost Overdrive",
+   "var": "CBS",
+   "off": "0156",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disable",
+    "1": "Enable",
+    "2": "Manual",
+    "15": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "Global C-state Control",
+   "var": "CBS",
+   "off": "0024",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "Power Supply Idle Control",
+   "var": "CBS",
+   "off": "0025",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Typical Current Idle",
+    "1": "Low Current Idle",
+    "15": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "NBIO Common Options > SMU Common Options",
+   "name": "DF Cstates",
+   "var": "CBS",
+   "off": "017F",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "15": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "NBIO Common Options > SMU Common Options",
+   "name": "CPPC",
+   "var": "CBS",
+   "off": "0181",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "15": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "NBIO Common Options > SMU Common Options",
+   "name": "CPPC Preferred Cores",
+   "var": "CBS",
+   "off": "0258",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "15": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "CPU Common Options > Thread Enablement",
+   "name": "SMT Control",
+   "var": "CBS",
+   "off": "028B",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disable",
+    "1": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "NBIO Common Options > SMU Common Options",
+   "name": "APBDIS",
+   "var": "CBS",
+   "off": "017E",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "0",
+    "1": "1",
+    "15": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Overclocking > DigitALL Power",
+   "name": "CPU Loadline Calibration Control",
+   "var": "SETUP",
+   "off": "0453",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "0%",
+    "1": "10%",
+    "2": "20%",
+    "3": "30%",
+    "4": "40%",
+    "5": "50%",
+    "6": "60%",
+    "7": "70%",
+    "8": "80%",
+    "9": "90%",
+    "10": "100%",
+    "11": "110%",
+    "12": "120%",
+    "13": "130%",
+    "14": "140%",
+    "15": "150%",
+    "16": "160%",
+    "17": "170%",
+    "18": "180%",
+    "19": "190%",
+    "20": "200%",
+    "85": "Disabled",
+    "240": "Auto"
+   }
+  },
+  {
+   "group": "4-FACEIT",
+   "menu": "Overclocking > Advanced CPU Configuration",
+   "name": "SVM Mode",
+   "var": "SETUP",
+   "off": "015A",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "4-FACEIT",
+   "menu": "AMD CBS > NBIO Common Options",
+   "name": "IOMMU",
+   "var": "CBS",
+   "off": "0149",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "15": "Auto"
+   }
+  },
+  {
+   "group": "4-FACEIT",
+   "menu": "Security > Trusted Computing",
+   "name": "TPM State",
+   "var": "SETUP",
+   "off": "000D",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "4-FACEIT",
+   "menu": "Security > Trusted Computing",
+   "name": "AMD fTPM switch",
+   "var": "SETUP",
+   "off": "002F",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "AMD CPU fTPM",
+    "2": "AMD CPU fTPM Disabled"
+   }
+  },
+  {
+   "group": "4-FACEIT",
+   "menu": "Advanced > CSM Configuration",
+   "name": "CSM Support",
+   "var": "SETUP",
+   "off": "01B4",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "4-FACEIT",
+   "menu": "Advanced > Windows OS Configuration",
+   "name": "BIOS CSM/UEFI Mode",
+   "var": "SETUP",
+   "off": "0152",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "CSM",
+    "1": "UEFI"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Advanced > PCIe/PCI Subsystem Settings",
+   "name": "Re-Size BAR Support",
+   "var": "SETUP",
+   "off": "0188",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Advanced > PCIe/PCI Subsystem Settings",
+   "name": "Above 4G Decoding",
+   "var": "SETUP",
+   "off": "0187",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Advanced > Integrated Peripherals",
+   "name": "HPET",
+   "var": "SETUP",
+   "off": "00A8",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Advanced > Windows OS Configuration",
+   "name": "Fast Boot",
+   "var": "SETUP",
+   "off": "0001",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Advanced > Power Management Setup",
+   "name": "ERP Ready",
+   "var": "SETUP",
+   "off": "0243",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Overclocking > Advanced CPU Configuration",
+   "name": "Spread Spectrum",
+   "var": "SETUP",
+   "off": "0149",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "2": "Auto"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "PCIe/PCI Subsystem Settings > PCI Express Settings",
+   "name": "ASPM Support",
+   "var": "SETUP",
+   "off": "0195",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Force L0s",
+    "55": "Auto"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Advanced > PCIe/PCI Subsystem Settings",
+   "name": "ASPM Control for CPU PCIe",
+   "var": "SETUP",
+   "off": "0114",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "L0s Entry",
+    "2": "L1 Entry",
+    "3": "L0s And L1 Entry",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Advanced > Integrated Peripherals",
+   "name": "HD Audio Controller",
+   "var": "SETUP",
+   "off": "0182",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  }
+ ]
+}
