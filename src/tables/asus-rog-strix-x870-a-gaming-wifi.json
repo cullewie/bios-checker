@@ -10,7 +10,7 @@
  "groups": {
   "1-RAM": "Bellek",
   "2-CPU": "İşlemci",
-  "3-Auto": "Auto kalmalı",
+  "3-Auto": "Diğer",
   "4-FACEIT": "FACEIT",
   "5-Sistem": "Sistem",
   "6-Fan": "Fan ve pompa"
@@ -565,14 +565,11 @@
    "var": "AOD",
    "off": "009B",
    "size": 1,
-   "target": 1,
-   "targetText": "Motherboard",
+   "target": 0,
+   "targetText": "değer 0",
    "fmt": "opt",
    "check": "ok",
-   "note": "bu iki alanin menu satirlariyla eslesmesi birlikte degistikleri icin ayrilmadi",
-   "names": {
-    "1": "Motherboard"
-   }
+   "note": "Hedef: güncel BIOS ayarı."
   },
   {
    "group": "2-CPU",
@@ -610,13 +607,12 @@
    "var": "AOD",
    "off": "00B6",
    "size": 1,
-   "target": 0,
-   "targetText": "Disabled",
+   "target": 1,
+   "targetText": "All Cores",
    "fmt": "opt",
    "check": "ok",
-   "note": "stok egri; 02.11 All Cores -10 ile CS2 farki sapma icinde",
+   "note": "Hedef: güncel BIOS ayarı.",
    "names": {
-    "0": "Disabled",
     "1": "All Cores"
    }
   },
@@ -702,13 +698,13 @@
    "var": "AOD",
    "off": "01B2",
    "size": 1,
-   "target": 255,
-   "targetText": "Auto",
+   "target": 1,
+   "targetText": "Enabled",
    "fmt": "opt",
    "check": "ok",
-   "note": "1-3-1 olculdu: Avg -%1,4",
+   "note": "Hedef: güncel BIOS ayarı.",
    "names": {
-    "255": "Auto"
+    "1": "Enabled"
    }
   },
   {
@@ -718,12 +714,13 @@
    "var": "CBS",
    "off": "03DE",
    "size": 1,
-   "target": 255,
-   "targetText": "Auto",
+   "target": 1,
+   "targetText": "Enabled",
    "fmt": "opt",
    "check": "ok",
-   "note": "olculebilir etki yok",
+   "note": "Hedef: güncel BIOS ayarı.",
    "names": {
+    "1": "Enabled",
     "255": "Auto"
    }
   },
@@ -750,13 +747,14 @@
    "var": "OCMR",
    "off": "093A",
    "size": 1,
-   "target": 0,
-   "targetText": "Auto",
+   "target": 5,
+   "targetText": "Level 5",
    "fmt": "opt",
    "check": "ok",
-   "note": "olculebilir etki yok",
+   "note": "Hedef: güncel BIOS ayarı.",
    "names": {
-    "0": "Auto"
+    "0": "Auto",
+    "5": "Level 5"
    }
   },
   {
@@ -786,7 +784,7 @@
    "targetText": "Disabled",
    "fmt": "opt",
    "check": "opt",
-   "note": "Enabled + Power Supply Idle Control Typical + iGPU kapali birlikte olculdu: etki yok; Auto da olur",
+   "note": "Hedef: güncel BIOS ayarı.",
    "names": {
     "0": "Disabled",
     "1": "Enabled"
@@ -799,13 +797,14 @@
    "var": "CBS",
    "off": "02DE",
    "size": 1,
-   "target": 0,
-   "targetText": "Typical Current Idle",
+   "target": 1,
+   "targetText": "Low Current Idle",
    "fmt": "opt",
    "check": "opt",
-   "note": "Global C-state Enabled ile birlikte olculdu: etki yok; Auto da olur",
+   "note": "Hedef: güncel BIOS ayarı.",
    "names": {
-    "0": "Typical Current Idle"
+    "0": "Typical Current Idle",
+    "1": "Low Current Idle"
    }
   },
   {

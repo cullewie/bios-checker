@@ -27,7 +27,7 @@ VARS = {
     },
 }
 
-GROUPS = {'1-RAM': 'Bellek', '2-CPU': 'İşlemci', '3-Auto': 'Auto kalmalı', '4-FACEIT': 'FACEIT', '5-Sistem': 'Sistem',
+GROUPS = {'1-RAM': 'Bellek', '2-CPU': 'İşlemci', '3-Auto': 'Diğer', '4-FACEIT': 'FACEIT', '5-Sistem': 'Sistem',
           '6-Fan': 'Fan ve pompa'}
 
 # how a row is checked: ok (must match), opt (optional: a different value is no warning), mine (personal: fan curve)
@@ -44,10 +44,19 @@ EXTRA_NAMES = {
 }
 
 
-# targets that differ from the target list (cullewie's own choice): (variable, offset) -> (raw, text)
+# targets that differ from the target list: cullewie's current BIOS (2604, read 2026-12-07).
+# (variable, offset) -> (raw, text). Text None: the option name is not known, the page shows "değer N".
+# Names for raw values not in the state dump are inferred from the option range or AMD's usual numbering.
 TARGETS = {
-    ('CBS', '0029'): (0, 'Disabled'),   # Global C-state Control
+    ('CBS', '0029'): (0, 'Disabled'),               # Global C-state Control
+    ('AOD', '009B'): (0, None),                     # PBO Limits
+    ('AOD', '00B6'): (1, 'All Cores'),              # Curve Optimizer
+    ('AOD', '01B2'): (1, 'Enabled'),                # DDR5 Nitro Mode (inferred: 255 Auto, 0 Disabled, 1 Enabled)
+    ('CBS', '03DE'): (1, 'Enabled'),                # Latency Under Load (inferred, same numbering)
+    ('OCMR', '093A'): (5, 'Level 5'),               # CPU Load-line Calibration (inferred: 0 Auto, 1-8 Level 1-8)
+    ('CBS', '02DE'): (1, 'Low Current Idle'),       # Power Supply Idle Control (inferred: 0 Typical Current Idle)
 }
+TARGET_NOTE = 'Hedef: güncel BIOS ayarı.'
 
 
 def fmt_of(row):
@@ -96,14 +105,17 @@ def main():
             off = r['Ofset'].upper().zfill(4)
             key = (r['Degisken'], off)
             if key in TARGETS:
-                r['Hedef_ham'], r['Hedef'] = str(TARGETS[key][0]), TARGETS[key][1]
+                raw_t, text_t = TARGETS[key]
+                r['Hedef_ham'], r['Hedef'] = str(raw_t), text_t or f'değer {raw_t}'
+                r['Not'] = TARGET_NOTE
             fmt = fmt_of(r)
             raw = int(r['Hedef_ham'])
             names = {}
             if fmt == 'opt':
                 names.update(seen.get(key, {}))
                 names.update(EXTRA_NAMES.get(key, {}))
-                names[raw] = r['Hedef']
+                if key not in TARGETS or TARGETS[key][1]:
+                    names[raw] = r['Hedef']
             # "Auto (255) da olur": that value is fine too
             alts = {int(m): 'Auto' for m in re.findall(r'Auto \((\d+)\) da olur', r['Not'])}
             names.update({k: v for k, v in alts.items() if k not in names})
