@@ -1,0 +1,497 @@
+{
+ "schemaVersion": 2,
+ "board": "PRIME H610M-R D4",
+ "aliases": [],
+ "maker": "ASUS",
+ "versions": [
+  "3801"
+ ],
+ "source": "ASUS BIOS 3801 (IFR)",
+ "groups": {
+  "1-RAM": "Bellek",
+  "2-CPU": "İşlemci",
+  "4-FACEIT": "FACEIT",
+  "5-Sistem": "Sistem"
+ },
+ "vars": {
+  "SETUP": {
+   "name": "Setup",
+   "guid": "{EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9}",
+   "size": 3364
+  },
+  "CPU": {
+   "name": "CpuSetup",
+   "guid": "{B08F97FF-E6E8-4193-A997-5E9E9B0ADB32}",
+   "size": 962
+  },
+  "SA": {
+   "name": "SaSetup",
+   "guid": "{72C5E28C-7783-43A1-8767-FAD73FCCAFA4}",
+   "size": 1434
+  },
+  "PCH": {
+   "name": "PchSetup",
+   "guid": "{4570B7F1-ADE8-4943-8DC3-406472842384}",
+   "size": 2065
+  },
+  "OCMR": {
+   "name": "VARSTORE_OCMR_SETTINGS_NAME",
+   "guid": "{A3A3B874-7636-4182-BA1E-F52C584494E3}",
+   "size": 19953
+  }
+ },
+ "rows": [
+  {
+   "group": "1-RAM",
+   "menu": "Setup > Ai Tweaker",
+   "name": "Ai Overclock Tuner",
+   "var": "OCMR",
+   "off": "0000",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "1": "Manual",
+    "5": "XMP I",
+    "6": "XMP II"
+   }
+  },
+  {
+   "group": "1-RAM",
+   "menu": "Memory Configuration > Memory Configuration",
+   "name": "Power Down Mode",
+   "var": "SA",
+   "off": "01A4",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "No Power Down",
+    "1": "APD",
+    "6": "PPD-DLLoff",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced > CPU Configuration",
+   "name": "Hyper-Threading",
+   "var": "CPU",
+   "off": "0006",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "CPU Configuration > CPU - Power Management Control",
+   "name": "Turbo Mode",
+   "var": "CPU",
+   "off": "0017",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "CPU Configuration > CPU - Power Management Control",
+   "name": "Intel(R) SpeedStep(tm)",
+   "var": "CPU",
+   "off": "000A",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "CPU Configuration > CPU - Power Management Control",
+   "name": "Intel(R) Speed Shift Technology",
+   "var": "CPU",
+   "off": "000C",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "CPU Configuration > CPU - Power Management Control",
+   "name": "CPU C-states",
+   "var": "CPU",
+   "off": "0015",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "CPU Configuration > CPU - Power Management Control",
+   "name": "Enhanced C-states",
+   "var": "CPU",
+   "off": "0016",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "CPU Configuration > CPU - Power Management Control",
+   "name": "Package C State Limit",
+   "var": "CPU",
+   "off": "004C",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "C0/C1",
+    "1": "C2",
+    "2": "C3",
+    "3": "C6",
+    "4": "C7",
+    "5": "C7S",
+    "6": "C8",
+    "7": "C9",
+    "8": "C10",
+    "254": "Cpu Default",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "CPU Configuration > CPU - Power Management Control",
+   "name": "C-State Auto Demotion",
+   "var": "CPU",
+   "off": "003F",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "C1"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "CPU Configuration > CPU - Power Management Control",
+   "name": "C-State Un-demotion",
+   "var": "CPU",
+   "off": "0040",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "C1"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "CPU Configuration > CPU - Power Management Control",
+   "name": "Race To Halt (RTH)",
+   "var": "CPU",
+   "off": "000B",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "CPU - Power Management Control >   View/Configure Turbo Options",
+   "name": "Energy Efficient Turbo",
+   "var": "CPU",
+   "off": "01D6",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "OverClocking Performance Menu > Processor",
+   "name": "Thermal Velocity Boost",
+   "var": "CPU",
+   "off": "02E4",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "OverClocking Performance Menu > Ring",
+   "name": "Ring Down Bin",
+   "var": "CPU",
+   "off": "01E9",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced > CPU Configuration",
+   "name": "Hardware Prefetcher",
+   "var": "CPU",
+   "off": "00C0",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Advanced > CPU Configuration",
+   "name": "Adjacent Cache Line Prefetch",
+   "var": "CPU",
+   "off": "00C1",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "CPU - Power Management Control >   View/Configure CPU Lock Options",
+   "name": "CFG Lock",
+   "var": "CPU",
+   "off": "0044",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "4-FACEIT",
+   "menu": "Advanced > CPU Configuration",
+   "name": "Intel (VMX) Virtualization Technology",
+   "var": "CPU",
+   "off": "00BA",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "4-FACEIT",
+   "menu": "Advanced > System Agent (SA) Configuration",
+   "name": "VT-d",
+   "var": "SA",
+   "off": "007E",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "4-FACEIT",
+   "menu": "Advanced > Trusted Computing",
+   "name": "Security Device Support",
+   "var": "SETUP",
+   "off": "0010",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disable",
+    "1": "Enable"
+   }
+  },
+  {
+   "group": "4-FACEIT",
+   "menu": "Boot > CSM (Compatibility Support Module)",
+   "name": "Launch CSM",
+   "var": "SETUP",
+   "off": "0CBD",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Advanced > Platform Misc Configuration",
+   "name": "Native ASPM",
+   "var": "SETUP",
+   "off": "0051",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "2": "Auto"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Advanced > Platform Misc Configuration",
+   "name": "DMI Link ASPM Control",
+   "var": "PCH",
+   "off": "0518",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "2": "L1",
+    "4": "Auto"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Advanced > Platform Misc Configuration",
+   "name": "PEG - ASPM",
+   "var": "SA",
+   "off": "037B",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "L0s",
+    "2": "L1",
+    "3": "L0sL1"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Advanced > Platform Misc Configuration",
+   "name": "PCH PCIe ASPM (Root Port 1)",
+   "var": "PCH",
+   "off": "011C",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "2": "L1",
+    "4": "Auto"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Advanced > Platform Misc Configuration",
+   "name": "PCH PCIe L1 Substates (Root Port 1)",
+   "var": "PCH",
+   "off": "02C0",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "L1.1",
+    "2": "L1.1 & L1.2"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Advanced > PCI Subsystem Settings",
+   "name": "Above 4G Decoding",
+   "var": "SETUP",
+   "off": "0C90",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Advanced > PCI Subsystem Settings",
+   "name": "Re-Size BAR Support",
+   "var": "SETUP",
+   "off": "0C91",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "System Agent (SA) Configuration > Graphics Configuration",
+   "name": "Primary Display",
+   "var": "SA",
+   "off": "00B2",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "CPU Graphics",
+    "1": "PEG Slot",
+    "2": "PCIE",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "System Agent (SA) Configuration > Graphics Configuration",
+   "name": "iGPU Multi-Monitor",
+   "var": "SA",
+   "off": "00B3",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Boot > Boot Configuration",
+   "name": "Fast Boot",
+   "var": "SETUP",
+   "off": "0002",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "Advanced > APM Configuration",
+   "name": "ErP Ready",
+   "var": "SETUP",
+   "off": "0D21",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enable(S4+S5)",
+    "2": "Enable(S5)"
+   }
+  }
+ ]
+}
