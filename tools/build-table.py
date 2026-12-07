@@ -44,6 +44,12 @@ EXTRA_NAMES = {
 }
 
 
+# targets that differ from the target list (cullewie's own choice): (variable, offset) -> (raw, text)
+TARGETS = {
+    ('CBS', '0029'): (0, 'Disabled'),   # Global C-state Control
+}
+
+
 def fmt_of(row):
     name, target = row['Ayar'], row['Hedef']
     if row['Degisken'] == 'OCMR' and 'Voltage' in name and re.fullmatch(r'\d+\.\d+', target):
@@ -89,6 +95,8 @@ def main():
         for r in csv.DictReader(f):
             off = r['Ofset'].upper().zfill(4)
             key = (r['Degisken'], off)
+            if key in TARGETS:
+                r['Hedef_ham'], r['Hedef'] = str(TARGETS[key][0]), TARGETS[key][1]
             fmt = fmt_of(r)
             raw = int(r['Hedef_ham'])
             names = {}
