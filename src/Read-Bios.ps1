@@ -1,8 +1,8 @@
 # cullewie's BIOS checker: reads this PC's board, BIOS version and BIOS settings. Only reads: nothing is written to
 # the firmware. Needs administrator rights (UEFI NVRAM).
 # The settings come from the board's table (tables\*.json, made by tools/build-table.py): for each setting, the UEFI
-# variable, offset and size, and the target value. This script reads the raw values; the page (web\app.js) compares
-# them with the targets and names them.
+# variable, offset and size, and its option names. This script reads the raw values; the page (web\app.js) names
+# them.
 #   The table is used when the board matches and the BIOS version is in its list ("exact"). Another BIOS version of the
 #   same board is read when every variable keeps the table's size ("size": the layout is very likely the same; checked
 #   for 2503 to 2604 on the X870-A). A variable with another size is not read: its settings are not shown.

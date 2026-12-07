@@ -13,8 +13,8 @@
   },
   {
    "path": "Read-Bios.ps1",
-   "size": 5493,
-   "sha256": "af7d779082ac1937d7e40ddde812b17edf94b6c143fe82980bbd099347867672"
+   "size": 5458,
+   "sha256": "b443b83f37fe78593987a0dfdd0f99ae5ed7ce601910b7acee5bece5bd2fae5d"
   },
   {
    "path": "Send-Bios.ps1",
@@ -38,13 +38,13 @@
   },
   {
    "path": "tables/asus-rog-strix-x870-a-gaming-wifi.json",
-   "size": 36379,
-   "sha256": "ca7a6c909d6f171a2faa89a8ef07ccca6051cf71d7ace50f80ec411b0f09c7b1"
+   "size": 19381,
+   "sha256": "a021e8aaf45aad56887cf9e4b65de7328b482dfb4e4d897292f4d964b0e0dfdf"
   },
   {
    "path": "web/app.js",
-   "size": 17625,
-   "sha256": "96c954bc9c2861b635296328ddf04ec7bef811d9a90894e120837e96f7f5feb8"
+   "size": 14964,
+   "sha256": "de1bbe19b5ad57014182bc064ef3e0823d0223b35ffbd1111edfb7ebc7f01d19"
   },
   {
    "path": "web/cullewie.ico",
@@ -53,8 +53,8 @@
   },
   {
    "path": "web/index.html",
-   "size": 7960,
-   "sha256": "4529b2e4d7b2f637caae4c2b6be9bd6b96fdec2d32d5f2d5253069d6703689ca"
+   "size": 6868,
+   "sha256": "d98565d0363dcb23a6d4bc945a95fea47dba2eb1cc0ad33fbd68e601829bb734"
   }
  ]
 }

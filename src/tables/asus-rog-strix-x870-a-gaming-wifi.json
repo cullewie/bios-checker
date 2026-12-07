@@ -1,5 +1,5 @@
 {
- "schemaVersion": 1,
+ "schemaVersion": 2,
  "board": "ROG STRIX X870-A GAMING WIFI",
  "maker": "ASUS",
  "versions": [
@@ -12,8 +12,7 @@
   "2-CPU": "İşlemci",
   "3-Auto": "Diğer",
   "4-FACEIT": "FACEIT",
-  "5-Sistem": "Sistem",
-  "6-Fan": "Fan ve pompa"
+  "5-Sistem": "Sistem"
  },
  "vars": {
   "OCMR": {
@@ -50,13 +49,19 @@
    "var": "OCMR",
    "off": "0000",
    "size": 1,
-   "target": 1,
-   "targetText": "Manual",
    "fmt": "opt",
-   "check": "ok",
-   "note": "EXPO/XMP yerine elle ayar",
    "names": {
-    "1": "Manual"
+    "0": "Auto",
+    "1": "Manual",
+    "5": "DOCP I",
+    "6": "DOCP II",
+    "7": "EXPO I",
+    "8": "EXPO II",
+    "9": "AEMP",
+    "10": "ROG Certified",
+    "11": "DOCP Tweaked",
+    "12": "EXPO Tweaked",
+    "13": "EXPO on the fly"
    }
   },
   {
@@ -66,11 +71,77 @@
    "var": "OCMR",
    "off": "085E",
    "size": 4,
-   "target": 8000,
-   "targetText": "DDR5-8000 (8000 MHz)",
-   "fmt": "mts",
-   "check": "ok",
-   "note": ""
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "2000": "2000 MHz",
+    "2400": "2400 MHz",
+    "3200": "3200 MHz",
+    "3400": "3400 MHz",
+    "3600": "3600 MHz",
+    "3800": "3800 MHz",
+    "4000": "4000 MHz",
+    "4200": "4200 MHz",
+    "4400": "4400 MHz",
+    "4600": "4600 MHz",
+    "4800": "4800 MHz",
+    "5000": "5000 MHz",
+    "5200": "5200 MHz",
+    "5400": "5400 MHz",
+    "5600": "5600 MHz",
+    "5800": "5800 MHz",
+    "6000": "6000 MHz",
+    "6200": "6200 MHz",
+    "6400": "6400 MHz",
+    "6600": "6600 MHz",
+    "6800": "6800 MHz",
+    "7000": "7000 MHz",
+    "7200": "7200 MHz",
+    "7400": "7400 MHz",
+    "7600": "7600 MHz",
+    "7800": "7800 MHz",
+    "8000": "8000 MHz",
+    "8100": "8100 MHz",
+    "8200": "8200 MHz",
+    "8300": "8300 MHz",
+    "8400": "8400 MHz",
+    "8500": "8500 MHz",
+    "8600": "8600 MHz",
+    "8700": "8700 MHz",
+    "8800": "8800 MHz",
+    "8900": "8900 MHz",
+    "9000": "9000 MHz",
+    "9100": "9100 MHz",
+    "9200": "9200 MHz",
+    "9300": "9300 MHz",
+    "9400": "9400 MHz",
+    "9500": "9500 MHz",
+    "9600": "9600 MHz",
+    "9700": "9700 MHz",
+    "9800": "9800 MHz",
+    "9900": "9900 MHz",
+    "10000": "10000 MHz",
+    "10100": "10100 MHz",
+    "10200": "10200 MHz",
+    "10300": "10300 MHz",
+    "10400": "10400 MHz",
+    "10500": "10500 MHz",
+    "10600": "10600 MHz",
+    "10700": "10700 MHz",
+    "10800": "10800 MHz",
+    "10900": "10900 MHz",
+    "11000": "11000 MHz",
+    "11100": "11100 MHz",
+    "11200": "11200 MHz",
+    "11300": "11300 MHz",
+    "11400": "11400 MHz",
+    "11500": "11500 MHz",
+    "11600": "11600 MHz",
+    "11700": "11700 MHz",
+    "11800": "11800 MHz",
+    "11900": "11900 MHz",
+    "12000": "12000 MHz"
+   }
   },
   {
    "group": "1-RAM",
@@ -79,11 +150,60 @@
    "var": "OCMR",
    "off": "0862",
    "size": 4,
-   "target": 2200,
-   "targetText": "2200 MHz",
-   "fmt": "mhz",
-   "check": "ok",
-   "note": "AMD Overclocking > Infinity Fabric Frequency (AOD@0094) de 2200 olmali; o alan sabit bir degerdeyse Ai Tweaker degeri uygulanmaz"
+   "fmt": "opt",
+   "names": {
+    "0": "Auto",
+    "800": "800 MHz",
+    "933": "933 MHz",
+    "1067": "1067 MHz",
+    "1200": "1200 MHz",
+    "1333": "1333 MHz",
+    "1367": "1367 MHz",
+    "1400": "1400 MHz",
+    "1433": "1433 MHz",
+    "1467": "1467 MHz",
+    "1500": "1500 MHz",
+    "1533": "1533 MHz",
+    "1567": "1567 MHz",
+    "1600": "1600 MHz",
+    "1633": "1633 MHz",
+    "1667": "1667 MHz",
+    "1700": "1700 MHz",
+    "1733": "1733 MHz",
+    "1767": "1767 MHz",
+    "1800": "1800 MHz",
+    "1833": "1833 MHz",
+    "1867": "1867 MHz",
+    "1900": "1900 MHz",
+    "1933": "1933 MHz",
+    "1967": "1967 MHz",
+    "2000": "2000 MHz",
+    "2033": "2033 MHz",
+    "2067": "2067 MHz",
+    "2100": "2100 MHz",
+    "2133": "2133 MHz",
+    "2167": "2167 MHz",
+    "2200": "2200 MHz",
+    "2233": "2233 MHz",
+    "2267": "2267 MHz",
+    "2300": "2300 MHz",
+    "2333": "2333 MHz",
+    "2367": "2367 MHz",
+    "2400": "2400 MHz",
+    "2433": "2433 MHz",
+    "2467": "2467 MHz",
+    "2500": "2500 MHz",
+    "2550": "2550 MHz",
+    "2600": "2600 MHz",
+    "2650": "2650 MHz",
+    "2700": "2700 MHz",
+    "2750": "2750 MHz",
+    "2800": "2800 MHz",
+    "2850": "2850 MHz",
+    "2900": "2900 MHz",
+    "2950": "2950 MHz",
+    "3000": "3000 MHz"
+   }
   },
   {
    "group": "1-RAM",
@@ -92,12 +212,10 @@
    "var": "OCMR",
    "off": "080D",
    "size": 1,
-   "target": 2,
-   "targetText": "Enabled",
    "fmt": "opt",
-   "check": "ok",
-   "note": "1,435 V ustu DRAM voltaji icin gerekli",
    "names": {
+    "0": "Auto",
+    "1": "Disabled",
     "2": "Enabled"
    }
   },
@@ -108,11 +226,7 @@
    "var": "OCMR",
    "off": "080E",
    "size": 2,
-   "target": 81,
-   "targetText": "1.600",
-   "fmt": "volt",
-   "check": "ok",
-   "note": "kod 81 = 0,79 + 0,01 x 81"
+   "fmt": "volt"
   },
   {
    "group": "1-RAM",
@@ -121,11 +235,7 @@
    "var": "OCMR",
    "off": "0810",
    "size": 2,
-   "target": 81,
-   "targetText": "1.600",
-   "fmt": "volt",
-   "check": "ok",
-   "note": ""
+   "fmt": "volt"
   },
   {
    "group": "1-RAM",
@@ -134,11 +244,7 @@
    "var": "OCMR",
    "off": "086A",
    "size": 2,
-   "target": 34,
-   "targetText": "34",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -147,11 +253,7 @@
    "var": "OCMR",
    "off": "086C",
    "size": 2,
-   "target": 46,
-   "targetText": "46",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -160,11 +262,7 @@
    "var": "OCMR",
    "off": "086E",
    "size": 2,
-   "target": 46,
-   "targetText": "46",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -173,11 +271,7 @@
    "var": "OCMR",
    "off": "0870",
    "size": 2,
-   "target": 46,
-   "targetText": "46",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -186,11 +280,7 @@
    "var": "OCMR",
    "off": "0872",
    "size": 2,
-   "target": 50,
-   "targetText": "50",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -199,11 +289,7 @@
    "var": "OCMR",
    "off": "0874",
    "size": 2,
-   "target": 96,
-   "targetText": "96",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -212,11 +298,7 @@
    "var": "OCMR",
    "off": "0876",
    "size": 2,
-   "target": 48,
-   "targetText": "48",
-   "fmt": "num",
-   "check": "ok",
-   "note": "BIOS 8000 MT/s icin 48 altini kabul etmiyor"
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -225,11 +307,7 @@
    "var": "OCMR",
    "off": "0878",
    "size": 2,
-   "target": 65535,
-   "targetText": "65535",
-   "fmt": "num",
-   "check": "ok",
-   "note": "sicakliga duyarli"
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -238,11 +316,7 @@
    "var": "OCMR",
    "off": "087A",
    "size": 2,
-   "target": 664,
-   "targetText": "664",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -251,11 +325,7 @@
    "var": "OCMR",
    "off": "087C",
    "size": 2,
-   "target": 852,
-   "targetText": "852",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -264,11 +334,7 @@
    "var": "OCMR",
    "off": "087E",
    "size": 2,
-   "target": 730,
-   "targetText": "730",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -277,11 +343,7 @@
    "var": "OCMR",
    "off": "0880",
    "size": 2,
-   "target": 14,
-   "targetText": "14",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -290,11 +352,7 @@
    "var": "OCMR",
    "off": "0882",
    "size": 2,
-   "target": 10,
-   "targetText": "10",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -303,11 +361,7 @@
    "var": "OCMR",
    "off": "0884",
    "size": 2,
-   "target": 8,
-   "targetText": "8",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -316,11 +370,7 @@
    "var": "OCMR",
    "off": "0886",
    "size": 2,
-   "target": 20,
-   "targetText": "20",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -329,11 +379,7 @@
    "var": "OCMR",
    "off": "0888",
    "size": 2,
-   "target": 16,
-   "targetText": "16",
-   "fmt": "num",
-   "check": "ok",
-   "note": "14 ile acilmiyor"
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -342,11 +388,7 @@
    "var": "OCMR",
    "off": "088A",
    "size": 2,
-   "target": 6,
-   "targetText": "6",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -355,11 +397,7 @@
    "var": "OCMR",
    "off": "0892",
    "size": 2,
-   "target": 8,
-   "targetText": "8",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -368,11 +406,7 @@
    "var": "OCMR",
    "off": "0894",
    "size": 2,
-   "target": 1,
-   "targetText": "1",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -381,11 +415,7 @@
    "var": "OCMR",
    "off": "0896",
    "size": 2,
-   "target": 1,
-   "targetText": "1",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -394,11 +424,7 @@
    "var": "OCMR",
    "off": "0898",
    "size": 2,
-   "target": 1,
-   "targetText": "1",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -407,11 +433,7 @@
    "var": "OCMR",
    "off": "089A",
    "size": 2,
-   "target": 8,
-   "targetText": "8",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -420,11 +442,7 @@
    "var": "OCMR",
    "off": "089C",
    "size": 2,
-   "target": 1,
-   "targetText": "1",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -433,11 +451,7 @@
    "var": "OCMR",
    "off": "089E",
    "size": 2,
-   "target": 1,
-   "targetText": "1",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -446,11 +460,7 @@
    "var": "OCMR",
    "off": "08A0",
    "size": 2,
-   "target": 1,
-   "targetText": "1",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -459,11 +469,7 @@
    "var": "OCMR",
    "off": "08A2",
    "size": 2,
-   "target": 6,
-   "targetText": "6",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -472,11 +478,7 @@
    "var": "OCMR",
    "off": "08A4",
    "size": 2,
-   "target": 20,
-   "targetText": "20",
-   "fmt": "num",
-   "check": "ok",
-   "note": ""
+   "fmt": "num"
   },
   {
    "group": "1-RAM",
@@ -485,13 +487,11 @@
    "var": "OCMR",
    "off": "08C3",
    "size": 1,
-   "target": 1,
-   "targetText": "Enabled",
    "fmt": "opt",
-   "check": "ok",
-   "note": "her acilista yeniden egitim yapilmaz",
    "names": {
-    "1": "Enabled"
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
    }
   },
   {
@@ -501,13 +501,11 @@
    "var": "OCMR",
    "off": "08C2",
    "size": 1,
-   "target": 0,
-   "targetText": "Disabled",
    "fmt": "opt",
-   "check": "ok",
-   "note": "",
    "names": {
-    "0": "Disabled"
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
    }
   },
   {
@@ -517,13 +515,11 @@
    "var": "OCMR",
    "off": "08CB",
    "size": 1,
-   "target": 2,
-   "targetText": "Enabled",
    "fmt": "opt",
-   "check": "ok",
-   "note": "",
    "names": {
-    "2": "Enabled"
+    "1": "Disabled",
+    "2": "Enabled",
+    "255": "Auto"
    }
   },
   {
@@ -533,13 +529,12 @@
    "var": "OCMR",
    "off": "08CD",
    "size": 1,
-   "target": 2,
-   "targetText": "Mixed(REFab/REFsb) Mode",
    "fmt": "opt",
-   "check": "ok",
-   "note": "",
    "names": {
-    "2": "Mixed(REFab/REFsb) Mode"
+    "0": "Normal Mode",
+    "1": "Fine Granularity Refresh Mode",
+    "2": "Mixed(REFab/REFsb) Mode",
+    "255": "Auto"
    }
   },
   {
@@ -549,13 +544,12 @@
    "var": "AOD",
    "off": "009A",
    "size": 1,
-   "target": 2,
-   "targetText": "Advanced",
    "fmt": "opt",
-   "check": "ok",
-   "note": "PBO Limits ile birlikte: Avg +%3,5 (olculdu)",
    "names": {
-    "2": "Advanced"
+    "0": "Disable",
+    "1": "Enabled",
+    "2": "Advanced",
+    "255": "Auto"
    }
   },
   {
@@ -565,11 +559,13 @@
    "var": "AOD",
    "off": "009B",
    "size": 1,
-   "target": 0,
-   "targetText": "değer 0",
    "fmt": "opt",
-   "check": "ok",
-   "note": "Hedef: güncel BIOS ayarı."
+   "names": {
+    "0": "Disable",
+    "1": "Motherboard",
+    "2": "Manual",
+    "255": "Auto"
+   }
   },
   {
    "group": "2-CPU",
@@ -578,13 +574,11 @@
    "var": "AOD",
    "off": "00AD",
    "size": 1,
-   "target": 1,
-   "targetText": "Enabled (Positive)",
    "fmt": "opt",
-   "check": "ok",
-   "note": "",
    "names": {
-    "1": "Enabled (Positive)"
+    "0": "Disabled",
+    "1": "Enabled (Positive)",
+    "2": "Enabled (Negative)"
    }
   },
   {
@@ -594,11 +588,7 @@
    "var": "AOD",
    "off": "00AE",
    "size": 1,
-   "target": 200,
-   "targetText": "200",
-   "fmt": "plusmhz",
-   "check": "ok",
-   "note": "9800X3D icin ust sinir; saat tavani 5,2 -> 5,425 GHz"
+   "fmt": "plusmhz"
   },
   {
    "group": "2-CPU",
@@ -607,13 +597,12 @@
    "var": "AOD",
    "off": "00B6",
    "size": 1,
-   "target": 1,
-   "targetText": "All Cores",
    "fmt": "opt",
-   "check": "ok",
-   "note": "Hedef: güncel BIOS ayarı.",
    "names": {
-    "1": "All Cores"
+    "0": "Disable",
+    "1": "All Cores",
+    "2": "Per Core",
+    "3": "Per CCD"
    }
   },
   {
@@ -623,13 +612,12 @@
    "var": "OCMR",
    "off": "08F7",
    "size": 1,
-   "target": 2,
-   "targetText": "Level 2",
    "fmt": "opt",
-   "check": "ok",
-   "note": "etkisi dogrulanmadi; cekirdek bazinda kararlilik testi yok",
    "names": {
-    "2": "Level 2"
+    "0": "Legacy",
+    "1": "Level 1",
+    "2": "Level 2",
+    "255": "Auto"
    }
   },
   {
@@ -639,17 +627,7 @@
    "var": "AOD",
    "off": "0094",
    "size": 2,
-   "target": 2200,
-   "targetText": "2200 MHz",
-   "fmt": "mhz",
-   "check": "ok",
-   "note": "Ai Tweaker FCLK degerini ezer; iki yerde ayni deger. Auto (65535) da olur",
-   "alt": [
-    65535
-   ],
-   "names": {
-    "65535": "Auto"
-   }
+   "fmt": "mhz"
   },
   {
    "group": "2-CPU",
@@ -658,16 +636,10 @@
    "var": "AOD",
    "off": "0096",
    "size": 1,
-   "target": 0,
-   "targetText": "UCLK=MEMCLK/2",
    "fmt": "opt",
-   "check": "opt",
-   "note": "8000 MT/s zaten Gear 2; Auto (255) da olur",
-   "alt": [
-    255
-   ],
    "names": {
     "0": "UCLK=MEMCLK/2",
+    "1": "UCLK=MEMCLK",
     "255": "Auto"
    }
   },
@@ -678,16 +650,10 @@
    "var": "AOD",
    "off": "0093",
    "size": 1,
-   "target": 0,
-   "targetText": "Disabled",
    "fmt": "opt",
-   "check": "opt",
-   "note": "DRAM Timing Control ile ayni; Auto (255) da olur",
-   "alt": [
-    255
-   ],
    "names": {
     "0": "Disabled",
+    "1": "Enabled",
     "255": "Auto"
    }
   },
@@ -698,13 +664,11 @@
    "var": "AOD",
    "off": "01B2",
    "size": 1,
-   "target": 1,
-   "targetText": "Enabled",
    "fmt": "opt",
-   "check": "ok",
-   "note": "Hedef: güncel BIOS ayarı.",
    "names": {
-    "1": "Enabled"
+    "0": "Disable",
+    "1": "Enable",
+    "255": "Auto"
    }
   },
   {
@@ -714,13 +678,10 @@
    "var": "CBS",
    "off": "03DE",
    "size": 1,
-   "target": 1,
-   "targetText": "Enabled",
    "fmt": "opt",
-   "check": "ok",
-   "note": "Hedef: güncel BIOS ayarı.",
    "names": {
-    "1": "Enabled",
+    "0": "Enabled",
+    "1": "Disabled",
     "255": "Auto"
    }
   },
@@ -731,12 +692,10 @@
    "var": "OCMR",
    "off": "0467",
    "size": 1,
-   "target": 255,
-   "targetText": "Auto",
    "fmt": "opt",
-   "check": "ok",
-   "note": "olculebilir etki yok",
    "names": {
+    "0": "Disabled",
+    "1": "Enabled",
     "255": "Auto"
    }
   },
@@ -747,14 +706,17 @@
    "var": "OCMR",
    "off": "093A",
    "size": 1,
-   "target": 5,
-   "targetText": "Level 5",
    "fmt": "opt",
-   "check": "ok",
-   "note": "Hedef: güncel BIOS ayarı.",
    "names": {
     "0": "Auto",
-    "5": "Level 5"
+    "1": "Level 1",
+    "2": "Level 2",
+    "3": "Level 3",
+    "4": "Level 4",
+    "5": "Level 5",
+    "6": "Level 6",
+    "7": "Level 7",
+    "8": "Level 8"
    }
   },
   {
@@ -764,12 +726,9 @@
    "var": "CBS",
    "off": "0035",
    "size": 1,
-   "target": 1,
-   "targetText": "Auto",
    "fmt": "opt",
-   "check": "ok",
-   "note": "kapali olculdu: etki yok; geri acmak icin power cycle",
    "names": {
+    "0": "Disable",
     "1": "Auto"
    }
   },
@@ -780,14 +739,11 @@
    "var": "CBS",
    "off": "0029",
    "size": 1,
-   "target": 0,
-   "targetText": "Disabled",
    "fmt": "opt",
-   "check": "opt",
-   "note": "Hedef: güncel BIOS ayarı.",
    "names": {
     "0": "Disabled",
-    "1": "Enabled"
+    "1": "Enabled",
+    "3": "Auto"
    }
   },
   {
@@ -797,14 +753,11 @@
    "var": "CBS",
    "off": "02DE",
    "size": 1,
-   "target": 1,
-   "targetText": "Low Current Idle",
    "fmt": "opt",
-   "check": "opt",
-   "note": "Hedef: güncel BIOS ayarı.",
    "names": {
     "0": "Typical Current Idle",
-    "1": "Low Current Idle"
+    "1": "Low Current Idle",
+    "255": "Auto"
    }
   },
   {
@@ -814,12 +767,10 @@
    "var": "OCMR",
    "off": "0419",
    "size": 1,
-   "target": 255,
-   "targetText": "Auto",
    "fmt": "opt",
-   "check": "ok",
-   "note": "",
    "names": {
+    "0": "Disabled",
+    "1": "Enabled",
     "255": "Auto"
    }
   },
@@ -830,13 +781,10 @@
    "var": "OCMR",
    "off": "0417",
    "size": 1,
-   "target": 0,
-   "targetText": "Disabled",
    "fmt": "opt",
-   "check": "ok",
-   "note": "ikinci CCD ve SMT kapatir; 9800X3D tek CCD",
    "names": {
-    "0": "Disabled"
+    "0": "Disabled",
+    "1": "Enabled"
    }
   },
   {
@@ -846,13 +794,10 @@
    "var": "OCMR",
    "off": "0418",
    "size": 1,
-   "target": 0,
-   "targetText": "Disabled",
    "fmt": "opt",
-   "check": "ok",
-   "note": "cift CCD icin",
    "names": {
-    "0": "Disabled"
+    "0": "Disabled",
+    "1": "Enabled"
    }
   },
   {
@@ -862,12 +807,13 @@
    "var": "OCMR",
    "off": "046C",
    "size": 1,
-   "target": 255,
-   "targetText": "Auto",
    "fmt": "opt",
-   "check": "ok",
-   "note": "PBO AMD Overclocking menusunden ayarlandi; iki yere farkli deger yazma",
    "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "2": "Manual",
+    "3": "Enhancement",
+    "4": "AMD ECO Mode",
     "255": "Auto"
    }
   },
@@ -878,12 +824,11 @@
    "var": "OCMR",
    "off": "048A",
    "size": 1,
-   "target": 255,
-   "targetText": "Auto",
    "fmt": "opt",
-   "check": "ok",
-   "note": "ayni neden",
    "names": {
+    "0": "Disabled",
+    "1": "Enabled (Positive)",
+    "2": "Enabled (Negative)",
     "255": "Auto"
    }
   },
@@ -894,13 +839,12 @@
    "var": "OCMR",
    "off": "06BC",
    "size": 1,
-   "target": 0,
-   "targetText": "Auto",
    "fmt": "opt",
-   "check": "ok",
-   "note": "ayni neden",
    "names": {
-    "0": "Auto"
+    "0": "Auto",
+    "1": "All Cores",
+    "2": "Per Core",
+    "3": "Per CCD"
    }
   },
   {
@@ -910,11 +854,12 @@
    "var": "OCMR",
    "off": "046D",
    "size": 1,
-   "target": 2,
-   "targetText": "Level 2 (80°C)",
-   "fmt": "temp",
-   "check": "ok",
-   "note": "BIOS varsayilani"
+   "fmt": "opt",
+   "names": {
+    "1": "Level 1 (90°C)",
+    "2": "Level 2 (80°C)",
+    "3": "Level 3 (70°C)"
+   }
   },
   {
    "group": "3-Auto",
@@ -923,12 +868,10 @@
    "var": "OCMR",
    "off": "08C4",
    "size": 1,
-   "target": 255,
-   "targetText": "Auto",
    "fmt": "opt",
-   "check": "ok",
-   "note": "",
    "names": {
+    "0": "UCLK=MEMCLK/2",
+    "1": "UCLK=MEMCLK",
     "255": "Auto"
    }
   },
@@ -939,13 +882,11 @@
    "var": "SETUP",
    "off": "00E1",
    "size": 1,
-   "target": 0,
-   "targetText": "Enable Firmware TPM",
    "fmt": "opt",
-   "check": "ok",
-   "note": "TPM 2.0 gerekli",
    "names": {
-    "0": "Enable Firmware TPM"
+    "0": "Enable Firmware TPM",
+    "1": "Enable HSP Firmware TPM",
+    "2": "Disable Firmware TPM"
    }
   },
   {
@@ -955,11 +896,7 @@
    "var": "SETUP",
    "off": "00F1",
    "size": 1,
-   "target": 1,
-   "targetText": "Enabled",
    "fmt": "opt",
-   "check": "ok",
-   "note": "VBS/HVCI icin gerekli",
    "names": {
     "0": "Disabled",
     "1": "Enabled"
@@ -972,11 +909,7 @@
    "var": "SETUP",
    "off": "00BF",
    "size": 1,
-   "target": 0,
-   "targetText": "Disabled",
    "fmt": "opt",
-   "check": "ok",
-   "note": "Secure Boot icin gerekli",
    "names": {
     "0": "Disabled",
     "1": "Enabled"
@@ -989,12 +922,10 @@
    "var": "CBS",
    "off": "003D",
    "size": 1,
-   "target": 15,
-   "targetText": "Auto",
    "fmt": "opt",
-   "check": "ok",
-   "note": "FACEIT IOMMU denetliyor; bu degerle gecti",
    "names": {
+    "0": "Disabled",
+    "1": "Enabled",
     "15": "Auto"
    }
   },
@@ -1005,11 +936,7 @@
    "var": "SETUP",
    "off": "0090",
    "size": 1,
-   "target": 1,
-   "targetText": "Enabled",
    "fmt": "opt",
-   "check": "ok",
-   "note": "",
    "names": {
     "0": "Disabled",
     "1": "Enabled"
@@ -1022,11 +949,7 @@
    "var": "SETUP",
    "off": "0091",
    "size": 1,
-   "target": 1,
-   "targetText": "Enabled",
    "fmt": "opt",
-   "check": "ok",
-   "note": "",
    "names": {
     "0": "Disabled",
     "1": "Enabled"
@@ -1039,13 +962,11 @@
    "var": "SETUP",
    "off": "00EC",
    "size": 1,
-   "target": 0,
-   "targetText": "Disabled",
    "fmt": "opt",
-   "check": "opt",
-   "note": "kapatmanin etkisi olculmedi (C-state/PSIC ile birlikte: etki yok); Auto da olur",
    "names": {
-    "0": "Disabled"
+    "0": "Disabled",
+    "2": "Force",
+    "255": "Auto"
    }
   },
   {
@@ -1055,13 +976,10 @@
    "var": "CBS",
    "off": "0485",
    "size": 1,
-   "target": 0,
-   "targetText": "Disabled",
    "fmt": "opt",
-   "check": "ok",
-   "note": "projeden once boyleydi; FACEIT ile calisti",
    "names": {
-    "0": "Disabled"
+    "0": "Disabled",
+    "1": "Enabled"
    }
   },
   {
@@ -1071,734 +989,11 @@
    "var": "SETUP",
    "off": "00CF",
    "size": 1,
-   "target": 0,
-   "targetText": "Disabled",
    "fmt": "opt",
-   "check": "opt",
-   "note": "",
    "names": {
-    "0": "Disabled"
+    "0": "Disabled",
+    "1": "Enabled"
    }
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Q-Fan Control",
-   "var": "QFAN",
-   "off": "0000",
-   "size": 1,
-   "target": 2,
-   "targetText": "PWM Mode",
-   "fmt": "opt",
-   "check": "mine",
-   "note": "",
-   "names": {
-    "2": "PWM Mode"
-   }
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Profile",
-   "var": "QFAN",
-   "off": "0008",
-   "size": 1,
-   "target": 3,
-   "targetText": "Manual",
-   "fmt": "opt",
-   "check": "mine",
-   "note": "",
-   "names": {
-    "3": "Manual"
-   }
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point1 Temperature",
-   "var": "QFAN",
-   "off": "000A",
-   "size": 1,
-   "target": 20,
-   "targetText": "20 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point1 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "0013",
-   "size": 1,
-   "target": 20,
-   "targetText": "20",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point2 Temperature",
-   "var": "QFAN",
-   "off": "000B",
-   "size": 1,
-   "target": 30,
-   "targetText": "30 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point2 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "0014",
-   "size": 1,
-   "target": 26,
-   "targetText": "26",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point3 Temperature",
-   "var": "QFAN",
-   "off": "000C",
-   "size": 1,
-   "target": 40,
-   "targetText": "40 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point3 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "0015",
-   "size": 1,
-   "target": 34,
-   "targetText": "34",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point4 Temperature",
-   "var": "QFAN",
-   "off": "000D",
-   "size": 1,
-   "target": 50,
-   "targetText": "50 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point4 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "0016",
-   "size": 1,
-   "target": 45,
-   "targetText": "45",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point5 Temperature",
-   "var": "QFAN",
-   "off": "000E",
-   "size": 1,
-   "target": 60,
-   "targetText": "60 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point5 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "0017",
-   "size": 1,
-   "target": 60,
-   "targetText": "60",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point6 Temperature",
-   "var": "QFAN",
-   "off": "000F",
-   "size": 1,
-   "target": 67,
-   "targetText": "67 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point6 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "0018",
-   "size": 1,
-   "target": 80,
-   "targetText": "80",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point7 Temperature",
-   "var": "QFAN",
-   "off": "0010",
-   "size": 1,
-   "target": 70,
-   "targetText": "70 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point7 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "0019",
-   "size": 1,
-   "target": 100,
-   "targetText": "100",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point8 Temperature",
-   "var": "QFAN",
-   "off": "0011",
-   "size": 1,
-   "target": 100,
-   "targetText": "100 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "CPU Fan Point8 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "001A",
-   "size": 1,
-   "target": 100,
-   "targetText": "100",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Q-Fan Control",
-   "var": "QFAN",
-   "off": "0031",
-   "size": 1,
-   "target": 2,
-   "targetText": "PWM Mode",
-   "fmt": "opt",
-   "check": "mine",
-   "note": "",
-   "names": {
-    "2": "PWM Mode"
-   }
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Profile",
-   "var": "QFAN",
-   "off": "0039",
-   "size": 1,
-   "target": 3,
-   "targetText": "Manual",
-   "fmt": "opt",
-   "check": "mine",
-   "note": "",
-   "names": {
-    "3": "Manual"
-   }
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point1 Temperature",
-   "var": "QFAN",
-   "off": "003B",
-   "size": 1,
-   "target": 20,
-   "targetText": "20 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point1 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "0044",
-   "size": 1,
-   "target": 20,
-   "targetText": "20",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point2 Temperature",
-   "var": "QFAN",
-   "off": "003C",
-   "size": 1,
-   "target": 30,
-   "targetText": "30 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point2 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "0045",
-   "size": 1,
-   "target": 26,
-   "targetText": "26",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point3 Temperature",
-   "var": "QFAN",
-   "off": "003D",
-   "size": 1,
-   "target": 40,
-   "targetText": "40 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point3 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "0046",
-   "size": 1,
-   "target": 34,
-   "targetText": "34",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point4 Temperature",
-   "var": "QFAN",
-   "off": "003E",
-   "size": 1,
-   "target": 50,
-   "targetText": "50 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point4 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "0047",
-   "size": 1,
-   "target": 45,
-   "targetText": "45",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point5 Temperature",
-   "var": "QFAN",
-   "off": "003F",
-   "size": 1,
-   "target": 60,
-   "targetText": "60 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point5 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "0048",
-   "size": 1,
-   "target": 60,
-   "targetText": "60",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point6 Temperature",
-   "var": "QFAN",
-   "off": "0040",
-   "size": 1,
-   "target": 67,
-   "targetText": "67 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point6 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "0049",
-   "size": 1,
-   "target": 80,
-   "targetText": "80",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point7 Temperature",
-   "var": "QFAN",
-   "off": "0041",
-   "size": 1,
-   "target": 70,
-   "targetText": "70 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point7 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "004A",
-   "size": 1,
-   "target": 100,
-   "targetText": "100",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point8 Temperature",
-   "var": "QFAN",
-   "off": "0042",
-   "size": 1,
-   "target": 100,
-   "targetText": "100 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration > Chassis Fan(s) Configuration",
-   "name": "Chassis Fan 1 Point8 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "004B",
-   "size": 1,
-   "target": 100,
-   "targetText": "100",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Q-Fan Control",
-   "var": "QFAN",
-   "off": "0126",
-   "size": 1,
-   "target": 2,
-   "targetText": "PWM Mode",
-   "fmt": "opt",
-   "check": "mine",
-   "note": "",
-   "names": {
-    "2": "PWM Mode"
-   }
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Profile",
-   "var": "QFAN",
-   "off": "012E",
-   "size": 1,
-   "target": 3,
-   "targetText": "Manual",
-   "fmt": "opt",
-   "check": "mine",
-   "note": "",
-   "names": {
-    "3": "Manual"
-   }
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point1 Temperature",
-   "var": "QFAN",
-   "off": "0130",
-   "size": 1,
-   "target": 30,
-   "targetText": "30 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point1 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "0139",
-   "size": 1,
-   "target": 20,
-   "targetText": "20",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point2 Temperature",
-   "var": "QFAN",
-   "off": "0131",
-   "size": 1,
-   "target": 40,
-   "targetText": "40 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point2 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "013A",
-   "size": 1,
-   "target": 20,
-   "targetText": "20",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point3 Temperature",
-   "var": "QFAN",
-   "off": "0132",
-   "size": 1,
-   "target": 50,
-   "targetText": "50 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point3 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "013B",
-   "size": 1,
-   "target": 36,
-   "targetText": "36",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point4 Temperature",
-   "var": "QFAN",
-   "off": "0133",
-   "size": 1,
-   "target": 58,
-   "targetText": "58 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point4 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "013C",
-   "size": 1,
-   "target": 52,
-   "targetText": "52",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point5 Temperature",
-   "var": "QFAN",
-   "off": "0134",
-   "size": 1,
-   "target": 65,
-   "targetText": "65 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point5 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "013D",
-   "size": 1,
-   "target": 68,
-   "targetText": "68",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point6 Temperature",
-   "var": "QFAN",
-   "off": "0135",
-   "size": 1,
-   "target": 70,
-   "targetText": "70 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point6 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "013E",
-   "size": 1,
-   "target": 84,
-   "targetText": "84",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point7 Temperature",
-   "var": "QFAN",
-   "off": "0136",
-   "size": 1,
-   "target": 85,
-   "targetText": "85 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point7 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "013F",
-   "size": 1,
-   "target": 100,
-   "targetText": "100",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point8 Temperature",
-   "var": "QFAN",
-   "off": "0137",
-   "size": 1,
-   "target": 100,
-   "targetText": "100 °C",
-   "fmt": "temp",
-   "check": "mine",
-   "note": ""
-  },
-  {
-   "group": "6-Fan",
-   "menu": "Monitor > Q-Fan Configuration",
-   "name": "AIO Pump Point8 Duty Cycle (%)",
-   "var": "QFAN",
-   "off": "0140",
-   "size": 1,
-   "target": 100,
-   "targetText": "100",
-   "fmt": "pct",
-   "check": "mine",
-   "note": ""
   }
  ]
 }
