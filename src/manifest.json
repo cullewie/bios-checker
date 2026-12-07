@@ -1,0 +1,60 @@
+{
+ "schemaVersion": 1,
+ "files": [
+  {
+   "path": "Checker.ps1",
+   "size": 8339,
+   "sha256": "bed34dce992c46d0cd78e60c424d99b5f641fc657ccf0789b77479583a619e43"
+  },
+  {
+   "path": "Nvram.ps1",
+   "size": 4967,
+   "sha256": "112345bf85318b18d2e1b681b09f1a92ccbdc760c98bbae6f557a7b6674ae334"
+  },
+  {
+   "path": "Read-Bios.ps1",
+   "size": 4919,
+   "sha256": "a60f6fb75188b66b8ed82699ee66fcf89acd9b8461356cab69511ef692306117"
+  },
+  {
+   "path": "Send-Bios.ps1",
+   "size": 7179,
+   "sha256": "4c130e70959da5c5cf82b6ba59af95292ad3efa2030eae589697b801c911941e"
+  },
+  {
+   "path": "WebView2/Microsoft.Web.WebView2.Core.dll",
+   "size": 703328,
+   "sha256": "43319abb99f77a74cc7e05c987e8e3dc9029bfd95bb2bbb9eef61c4976998313"
+  },
+  {
+   "path": "WebView2/Microsoft.Web.WebView2.Wpf.dll",
+   "size": 86368,
+   "sha256": "bacbc2252b260d20329b8bedc09390e61df21b7e8aef3fc1411862d86ddbae03"
+  },
+  {
+   "path": "WebView2/WebView2Loader.dll",
+   "size": 195424,
+   "sha256": "37996d81f0f3a13e93549f74f722fce25d70b00e93e4a470c34b75d7231bfd1d"
+  },
+  {
+   "path": "tables/asus-rog-strix-x870-a-gaming-wifi.json",
+   "size": 36555,
+   "sha256": "8bc6820824f824b90460978d50590f38a8cdc7043a642d45d319e1f99fceb715"
+  },
+  {
+   "path": "web/app.js",
+   "size": 17673,
+   "sha256": "9db400fbf9042e9d4bfab849ca4643abb680e82767b8f0fd60ed37c6c6b0c2ce"
+  },
+  {
+   "path": "web/cullewie.ico",
+   "size": 141337,
+   "sha256": "b504c821b02c9e28a0dae6f1d94560109e57917e73aea8a50418a2b582bfaa9a"
+  },
+  {
+   "path": "web/index.html",
+   "size": 7960,
+   "sha256": "4529b2e4d7b2f637caae4c2b6be9bd6b96fdec2d32d5f2d5253069d6703689ca"
+  }
+ ]
+}
