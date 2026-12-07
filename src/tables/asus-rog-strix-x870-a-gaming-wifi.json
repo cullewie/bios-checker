@@ -12,7 +12,8 @@
   "2-CPU": "İşlemci",
   "3-Auto": "Diğer",
   "4-FACEIT": "FACEIT",
-  "5-Sistem": "Sistem"
+  "5-Sistem": "Sistem",
+  "6-CBS": "AMD CBS"
  },
  "vars": {
   "OCMR": {
@@ -993,6 +994,274 @@
    "names": {
     "0": "Disabled",
     "1": "Enabled"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "Platform First Error Handling",
+   "var": "CBS",
+   "off": "0027",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "ACPI _CST C1 Declaration",
+   "var": "CBS",
+   "off": "002E",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "MCA error thresh enable",
+   "var": "CBS",
+   "off": "002F",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "False",
+    "1": "True",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "SMU and PSP Debug Mode",
+   "var": "CBS",
+   "off": "0032",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "PPIN Opt-in",
+   "var": "CBS",
+   "off": "0033",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "SNP Memory (RMP Table) Coverage",
+   "var": "CBS",
+   "off": "00B3",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "2": "Custom",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "SMEE",
+   "var": "CBS",
+   "off": "00B8",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disable",
+    "1": "Enable",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "Log Transparent Errors",
+   "var": "CBS",
+   "off": "0372",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "AVX512",
+   "var": "CBS",
+   "off": "0373",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "MONITOR and MWAIT disable",
+   "var": "CBS",
+   "off": "0374",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "CPU Speculative Store Modes",
+   "var": "CBS",
+   "off": "0376",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Balanced",
+    "1": "More Speculative",
+    "2": "Less Speculative",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "SVM Enable",
+   "var": "CBS",
+   "off": "0378",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "Disable DF to external downstream IP Sync Flood Propagation",
+   "var": "CBS",
+   "off": "0039",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Sync flood enabled",
+    "1": "Sync flood disabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "Disable DF sync flood propagation",
+   "var": "CBS",
+   "off": "003A",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Sync flood enabled",
+    "1": "Sync flood disabled",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "Freeze DF module queues on error",
+   "var": "CBS",
+   "off": "003B",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "DF Cstates",
+   "var": "CBS",
+   "off": "003C",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "ACPI SRAT L3 Cache As NUMA Domain",
+   "var": "CBS",
+   "off": "01C6",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "Memory interleaving",
+   "var": "CBS",
+   "off": "0036",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "7": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "Advanced > AMD CBS",
+   "name": "DRAM map inversion",
+   "var": "CBS",
+   "off": "0038",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "3": "Auto"
    }
   }
  ]

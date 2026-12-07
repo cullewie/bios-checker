@@ -1,0 +1,137 @@
+{
+ "note": "AMD CBS settings (AGESA, AM5 Raphael/Granite Ridge: AmdSetupRPL). Same offsets on ASUS X870-A 2604 and MSI B650 TOMAHAWK 1.Q0 (IFR).",
+ "rows": [
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "0027",
+   "prompt": "Platform First Error Handling"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "002E",
+   "prompt": "ACPI _CST C1 Declaration"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "002F",
+   "prompt": "MCA error thresh enable"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "0032",
+   "prompt": "SMU and PSP Debug Mode"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "0033",
+   "prompt": "PPIN Opt-in"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "00B3",
+   "prompt": "SNP Memory (RMP Table) Coverage"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "00B8",
+   "prompt": "SMEE"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "0372",
+   "prompt": "Log Transparent Errors"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "0373",
+   "prompt": "AVX512"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "0374",
+   "prompt": "MONITOR and MWAIT disable"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "0376",
+   "prompt": "CPU Speculative Store Modes"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "0378",
+   "prompt": "SVM Enable"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "0029",
+   "prompt": "Global C-state Control"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "02DE",
+   "prompt": "Power Supply Idle Control"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "03DE",
+   "prompt": "Latency Under Load (LUL)"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "0039",
+   "prompt": "Disable DF to external downstream IP Sync Flood Propagation"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "003A",
+   "prompt": "Disable DF sync flood propagation"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "003B",
+   "prompt": "Freeze DF module queues on error"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "003C",
+   "prompt": "DF Cstates"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "01C6",
+   "prompt": "ACPI SRAT L3 Cache As NUMA Domain"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "0036",
+   "prompt": "Memory interleaving"
+  },
+  {
+   "group": "6-CBS",
+   "var": "CBS",
+   "off": "0038",
+   "prompt": "DRAM map inversion"
+  }
+ ]
+}

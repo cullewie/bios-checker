@@ -30,7 +30,8 @@ VARS = {
     },
 }
 
-GROUPS = {'1-RAM': 'Bellek', '2-CPU': 'İşlemci', '3-Auto': 'Diğer', '4-FACEIT': 'FACEIT', '5-Sistem': 'Sistem'}
+GROUPS = {'1-RAM': 'Bellek', '2-CPU': 'İşlemci', '3-Auto': 'Diğer', '4-FACEIT': 'FACEIT', '5-Sistem': 'Sistem',
+          '6-CBS': 'AMD CBS'}
 SKIP_GROUPS = {'6-Fan'}
 
 
@@ -60,7 +61,7 @@ def option_names(text):
         k, _, v = part.partition('=')
         if not k.strip().isdigit():
             return {}
-        v = re.sub(r'\*m?$', '', v.strip()).split(':')[0].strip()
+        v = re.sub(r'[*~]+$', '', v.strip()).split(':')[0].strip()
         out[int(k)] = v
     return out
 
@@ -70,6 +71,7 @@ def main():
     ap.add_argument('--list', required=True)
     ap.add_argument('--ifr', required=True)
     ap.add_argument('--state')
+    ap.add_argument('--extra', action='append', default=[], help='a spec file (tools/specs) whose rows are added')
     ap.add_argument('--board', required=True)
     ap.add_argument('--maker', required=True)
     ap.add_argument('--versions', required=True)
@@ -116,6 +118,22 @@ def main():
             if names:
                 row['names'] = {str(k): v for k, v in sorted(names.items())}
             rows.append(row)
+
+    # extra rows from spec files, named by the IFR; a setting already listed is not added twice
+    have = {(r['var'], r['off']) for r in rows}
+    for path in a.extra:
+        for s in json.load(open(path, encoding='utf-8'))['rows']:
+            key = (s['var'], s['off'].upper().zfill(4))
+            if key in have:
+                continue
+            found = [(p, n) for p, n in ifr.get(key, []) if p.strip() == s['prompt']]
+            if not found:
+                raise SystemExit(f"{key} '{s['prompt']}' is not in the IFR")
+            row = {'group': s['group'], 'menu': s.get('menu', 'Advanced > AMD CBS'), 'name': s.get('name', s['prompt']),
+                   'var': key[0], 'off': key[1], 'size': 1, 'fmt': 'opt',
+                   'names': {str(k): v for k, v in sorted(found[0][1].items())}}
+            rows.append(row)
+            have.add(key)
 
     table = {
         'schemaVersion': 2,
