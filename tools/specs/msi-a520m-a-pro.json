@@ -1,0 +1,233 @@
+{
+ "board": "A520M-A PRO (MS-7C96)",
+ "aliases": [
+  "A520M-A PRO"
+ ],
+ "maker": "MSI",
+ "versions": [
+  "1.L1"
+ ],
+ "source": "MSI BIOS 7C96v1L1 (IFR)",
+ "note": "AM4. Setup: only offsets below 0x46C (they match the BIOS default image); the MSI OC menu copies per CPU family after it do not. CBS: the Zen 2/Zen 3 (SSP) form.",
+ "vars": {
+  "SETUP": {
+   "name": "Setup",
+   "guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9",
+   "size": 1655
+  },
+  "CBS": {
+   "name": "AmdSetup",
+   "guid": "3A997502-647A-4C82-998E-52EF9486A247",
+   "size": 1553,
+   "blob": "CbsSetupDxeSSP"
+  }
+ },
+ "rows": [
+  {
+   "group": "1-RAM",
+   "var": "SETUP",
+   "off": "0144",
+   "prompt": "A-XMP"
+  },
+  {
+   "group": "1-RAM",
+   "var": "SETUP",
+   "off": "0142",
+   "prompt": "Adjusted DRAM Frequency Value",
+   "name": "DRAM Frequency (MT/s)"
+  },
+  {
+   "group": "1-RAM",
+   "var": "CBS",
+   "off": "00D5",
+   "prompt": "Memory Clock Speed"
+  },
+  {
+   "group": "1-RAM",
+   "var": "CBS",
+   "off": "0152",
+   "prompt": "FCLK Frequency"
+  },
+  {
+   "group": "1-RAM",
+   "var": "CBS",
+   "off": "0155",
+   "prompt": "UCLK DIV1 MODE"
+  },
+  {
+   "group": "1-RAM",
+   "var": "CBS",
+   "off": "0102",
+   "prompt": "Gear Down Mode"
+  },
+  {
+   "group": "1-RAM",
+   "var": "CBS",
+   "off": "0103",
+   "prompt": "Power Down Enable"
+  },
+  {
+   "group": "1-RAM",
+   "var": "CBS",
+   "off": "0101",
+   "prompt": "Cmd2T"
+  },
+  {
+   "group": "1-RAM",
+   "var": "SETUP",
+   "off": "014C",
+   "prompt": "Memory Fast Boot"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CBS",
+   "off": "0023",
+   "prompt": "Core Performance Boost"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CBS",
+   "off": "0156",
+   "prompt": "Precision Boost Overdrive"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CBS",
+   "off": "0024",
+   "prompt": "Global C-state Control"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CBS",
+   "off": "0025",
+   "prompt": "Power Supply Idle Control"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CBS",
+   "off": "017F",
+   "prompt": "DF Cstates"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CBS",
+   "off": "0181",
+   "prompt": "CPPC"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CBS",
+   "off": "0258",
+   "prompt": "CPPC Preferred Cores"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CBS",
+   "off": "028B",
+   "prompt": "SMT Control"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CBS",
+   "off": "017E",
+   "prompt": "APBDIS"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0453",
+   "prompt": "CPU Loadline Calibration Control"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "SETUP",
+   "off": "015A",
+   "prompt": "SVM Mode"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "CBS",
+   "off": "0149",
+   "prompt": "IOMMU"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "SETUP",
+   "off": "000D",
+   "prompt": "TPM State"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "SETUP",
+   "off": "002F",
+   "prompt": "AMD fTPM switch"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "SETUP",
+   "off": "01B4",
+   "prompt": "CSM Support"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "SETUP",
+   "off": "0152",
+   "prompt": "BIOS CSM/UEFI Mode"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0188",
+   "prompt": "Re-Size BAR Support"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0187",
+   "prompt": "Above 4G memory/Crypto Currency mining",
+   "name": "Above 4G Decoding"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "00A8",
+   "prompt": "HPET"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0001",
+   "prompt": "Fast Boot"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0243",
+   "prompt": "ERP Ready"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0149",
+   "prompt": "Spread Spectrum"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0195",
+   "prompt": "ASPM Support"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0114",
+   "prompt": "ASPM Control for CPU PCIe"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0182",
+   "prompt": "HD Audio Controller"
+  }
+ ]
+}

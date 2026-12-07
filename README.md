@@ -18,6 +18,7 @@ Başlat menüsüne **cullewie's BIOS checker** eklenir.
 | MSI MAG B650 TOMAHAWK WIFI | 1.Q0 (7D75v1Q) | BIOS dosyasının IFR'si; yalnız AMD ayarları ve tek kopyalı MSI ayarları |
 | ASUS PRIME H610M-R D4 | 3801 | BIOS dosyasının IFR'si; Intel ayarları |
 | Gigabyte H410M H V3 | F6 | BIOS dosyasının IFR'si; Intel ayarları |
+| MSI A520M-A PRO | 1.L1 (7C96v1L1) | BIOS dosyasının IFR'si; AM4 (Zen 2/Zen 3) ayarları |
 | Diğer AM5 kartları | hepsi | yalnız AMD ayarları (genel tablo) |
 
 Listede olmayan kartta pencere anakartı ve BIOS sürümünü gösterir; ayar listesi görünmez.

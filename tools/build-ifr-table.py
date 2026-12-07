@@ -47,16 +47,25 @@ def main():
         have = {(r['var'], r['off'].upper()) for r in spec['rows']}
         spec['rows'] += [r for r in extra['rows'] if (r['var'], r['off'].upper()) not in have]
 
+    # (name, GUID) -> sizes; a BIOS can declare one variable with several sizes (one per CPU family form)
     sizes = {}
     with open(a.varstores, encoding='utf-8', newline='') as f:
         for v in csv.DictReader(f, delimiter='\t'):
-            sizes[(v['Name'], v['Guid'].strip('{}').upper())] = int(v['Size'])
+            sizes.setdefault((v['Name'], v['Guid'].strip('{}').upper()), []).append(int(v['Size']))
     variables = {}
+    blobs = {}
     for alias, v in spec['vars'].items():
         guid = v['guid'].strip('{}').upper()
         if (v['name'], guid) not in sizes:
             sys.exit(f"variable {v['name']} {guid} is not in the IFR")
-        variables[alias] = {'name': v['name'], 'guid': '{' + guid + '}', 'size': sizes[(v['name'], guid)]}
+        # "size": the variable's size in NVRAM, when the IFR declares it with more than one size
+        size = v.get('size', sizes[(v['name'], guid)][-1])
+        if size not in sizes[(v['name'], guid)]:
+            sys.exit(f"variable {v['name']} {guid}: size {size} is not in the IFR ({sizes[(v['name'], guid)]})")
+        variables[alias] = {'name': v['name'], 'guid': '{' + guid + '}', 'size': size}
+        # "blob": only the IFR of the driver whose path contains this text (for example the CBS form of one CPU family)
+        if v.get('blob'):
+            blobs[alias] = v['blob']
     store = {v['name']: k for k, v in variables.items()}
 
     # (alias, offset) -> [(prompt, form path, size, names)]
@@ -64,7 +73,7 @@ def main():
     with open(a.ifr, encoding='utf-8', errors='replace', newline='') as f:
         for q in csv.DictReader(f, delimiter='\t'):
             alias = store.get(q['VarStore'])
-            if alias and q['OffsetHex']:
+            if alias and q['OffsetHex'] and blobs.get(alias, '') in q['Blob']:
                 ifr.setdefault((alias, q['OffsetHex'].upper()), []).append(
                     (q['Prompt'].strip(), f"{q['Parent']} > {q['Form']}".strip(' >'), int(q['Size'] or 0),
                      option_names(q['Options']) if q['Options'] else {}))
