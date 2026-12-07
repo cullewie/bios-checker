@@ -42,6 +42,11 @@
    "sha256": "24c4870ea367ba6466c17019d0e6f3b03171a5c35c8b0a9032a792842bb4ff40"
   },
   {
+   "path": "tables/asus-prime-h610m-r-d4.json",
+   "size": 9347,
+   "sha256": "9fe94d0808cf4bf7d7a9d339998152ffa3bf1815f9182c2e48bba1716f4ee7b0"
+  },
+  {
    "path": "tables/asus-rog-strix-x870-a-gaming-wifi.json",
    "size": 24134,
    "sha256": "9a5f93b3ca9e1fd99fcc5f078738a1ed1e3944dbd6305932a11a9710c2ee3eca"

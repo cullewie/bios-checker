@@ -1,0 +1,233 @@
+{
+ "board": "PRIME H610M-R D4",
+ "aliases": [],
+ "maker": "ASUS",
+ "versions": [
+  "3801"
+ ],
+ "source": "ASUS BIOS 3801 (IFR)",
+ "vars": {
+  "SETUP": {
+   "name": "Setup",
+   "guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9"
+  },
+  "CPU": {
+   "name": "CpuSetup",
+   "guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32"
+  },
+  "SA": {
+   "name": "SaSetup",
+   "guid": "72C5E28C-7783-43A1-8767-FAD73FCCAFA4"
+  },
+  "PCH": {
+   "name": "PchSetup",
+   "guid": "4570B7F1-ADE8-4943-8DC3-406472842384"
+  },
+  "OCMR": {
+   "name": "VARSTORE_OCMR_SETTINGS_NAME",
+   "guid": "A3A3B874-7636-4182-BA1E-F52C584494E3"
+  }
+ },
+ "rows": [
+  {
+   "group": "1-RAM",
+   "var": "OCMR",
+   "off": "0000",
+   "prompt": "Ai Overclock Tuner"
+  },
+  {
+   "group": "1-RAM",
+   "var": "SA",
+   "off": "01A4",
+   "prompt": "Power Down Mode"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "0006",
+   "prompt": "Hyper-Threading"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "0017",
+   "prompt": "Turbo Mode"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "000A",
+   "prompt": "Intel(R) SpeedStep(tm)"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "000C",
+   "prompt": "Intel(R) Speed Shift Technology"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "0015",
+   "prompt": "CPU C-states"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "0016",
+   "prompt": "Enhanced C-states"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "004C",
+   "prompt": "Package C State Limit"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "003F",
+   "prompt": "C-State Auto Demotion"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "0040",
+   "prompt": "C-State Un-demotion"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "000B",
+   "prompt": "Race To Halt (RTH)"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "01D6",
+   "prompt": "Energy Efficient Turbo"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "02E4",
+   "prompt": "Thermal Velocity Boost"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "01E9",
+   "prompt": "Ring Down Bin"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "00C0",
+   "prompt": "Hardware Prefetcher"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "00C1",
+   "prompt": "Adjacent Cache Line Prefetch"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "0044",
+   "prompt": "CFG Lock"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "CPU",
+   "off": "00BA",
+   "prompt": "Intel (VMX) Virtualization Technology"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "SA",
+   "off": "007E",
+   "prompt": "VT-d"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "SETUP",
+   "off": "0010",
+   "prompt": "Security Device Support"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "SETUP",
+   "off": "0CBD",
+   "prompt": "Launch CSM"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0051",
+   "prompt": "Native ASPM"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "PCH",
+   "off": "0518",
+   "prompt": "DMI Link ASPM Control"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SA",
+   "off": "037B",
+   "prompt": "PEG - ASPM"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "PCH",
+   "off": "011C",
+   "prompt": "ASPM",
+   "name": "PCH PCIe ASPM (Root Port 1)"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "PCH",
+   "off": "02C0",
+   "prompt": "L1 Substates",
+   "name": "PCH PCIe L1 Substates (Root Port 1)"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0C90",
+   "prompt": "Above 4G Decoding"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0C91",
+   "prompt": "Re-Size BAR Support"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SA",
+   "off": "00B2",
+   "prompt": "Primary Display"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SA",
+   "off": "00B3",
+   "prompt": "iGPU Multi-Monitor"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0002",
+   "prompt": "Fast Boot"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0D21",
+   "prompt": "ErP Ready"
+  }
+ ]
+}
