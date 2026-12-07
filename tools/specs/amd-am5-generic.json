@@ -1,0 +1,122 @@
+{
+ "board": "AMD AM5",
+ "generic": true,
+ "aliases": [],
+ "maker": "AMD",
+ "versions": [],
+ "source": "AMD AGESA settings, same offsets on ASUS X870-A 2604 and MSI B650 TOMAHAWK 1.Q0 (IFR)",
+ "note": "Used for a board with no table of its own. Variable sizes differ between AGESA versions, so any size is read; Read-Bios drops the list when most values are not known options.",
+ "vars": {
+  "AOD": {
+   "name": "AodSetupRpl",
+   "guid": "5ED15DC0-EDEF-4161-9151-6014C4CC630C"
+  },
+  "CBS": {
+   "name": "AmdSetupRPL",
+   "guid": "3A997502-647A-4C82-998E-52EF9486A247"
+  }
+ },
+ "include": [
+  "amd-cbs-rpl.json"
+ ],
+ "rows": [
+  {
+   "group": "1-RAM",
+   "var": "AOD",
+   "off": "0094",
+   "prompt": "Infinity Fabric Frequency and Dividers",
+   "name": "Infinity Fabric Frequency"
+  },
+  {
+   "group": "1-RAM",
+   "var": "AOD",
+   "off": "0096",
+   "prompt": "UCLK DIV1 MODE"
+  },
+  {
+   "group": "1-RAM",
+   "var": "CBS",
+   "off": "026C",
+   "prompt": "Memory Context Restore"
+  },
+  {
+   "group": "1-RAM",
+   "var": "AOD",
+   "off": "0093",
+   "prompt": "Power Down Enable"
+  },
+  {
+   "group": "1-RAM",
+   "var": "AOD",
+   "off": "01B2",
+   "prompt": "DDR5 Nitro Mode"
+  },
+  {
+   "group": "2-CPU",
+   "var": "AOD",
+   "off": "009A",
+   "prompt": "Precision Boost Overdrive"
+  },
+  {
+   "group": "2-CPU",
+   "var": "AOD",
+   "off": "009B",
+   "prompt": "PBO Limits"
+  },
+  {
+   "group": "2-CPU",
+   "var": "AOD",
+   "off": "00AD",
+   "prompt": "CPU Boost Clock Override"
+  },
+  {
+   "group": "2-CPU",
+   "var": "AOD",
+   "off": "00AE",
+   "prompt": "Max CPU Boost Clock Override(+)",
+   "fmt": "plusmhz"
+  },
+  {
+   "group": "2-CPU",
+   "var": "AOD",
+   "off": "00B6",
+   "prompt": "Curve Optimizer"
+  },
+  {
+   "group": "3-Auto",
+   "var": "CBS",
+   "off": "0029",
+   "prompt": "Global C-state Control"
+  },
+  {
+   "group": "3-Auto",
+   "var": "CBS",
+   "off": "02DE",
+   "prompt": "Power Supply Idle Control"
+  },
+  {
+   "group": "3-Auto",
+   "var": "CBS",
+   "off": "03DE",
+   "prompt": "Latency Under Load (LUL)"
+  },
+  {
+   "group": "3-Auto",
+   "var": "CBS",
+   "off": "0035",
+   "prompt": "SMT Control"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "CBS",
+   "off": "003D",
+   "prompt": "IOMMU"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "CBS",
+   "off": "0485",
+   "prompt": "Pluton Attribute Control"
+  }
+ ]
+}

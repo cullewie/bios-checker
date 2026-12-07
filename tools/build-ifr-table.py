@@ -89,6 +89,11 @@ def main():
         'groups': {g: GROUPS[g] for g in dict.fromkeys(r['group'] for r in rows)},
         'vars': variables, 'rows': rows,
     }
+    if spec.get('generic'):
+        # a table for any board: the variables are read whatever their size
+        table['generic'] = True
+        for v in variables.values():
+            v['size'] = 0
     with open(a.out, 'w', encoding='utf-8', newline='\n') as f:
         json.dump(table, f, ensure_ascii=False, indent=1)
         f.write('\n')
