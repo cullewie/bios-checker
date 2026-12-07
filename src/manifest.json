@@ -52,6 +52,11 @@
    "sha256": "9a5f93b3ca9e1fd99fcc5f078738a1ed1e3944dbd6305932a11a9710c2ee3eca"
   },
   {
+   "path": "tables/gigabyte-h410m-h-v3.json",
+   "size": 11878,
+   "sha256": "4efa79519bdf10d58022b4de5054a9361cf2609e88615c79160b441aa8a75c61"
+  },
+  {
    "path": "tables/msi-mag-b650-tomahawk-wifi.json",
    "size": 13349,
    "sha256": "99452399d83e956074116bd922ad804c7762f6cd55bb23725ec6d5c2c842fa9f"

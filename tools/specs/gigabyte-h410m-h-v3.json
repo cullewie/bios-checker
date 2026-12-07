@@ -1,0 +1,283 @@
+{
+ "board": "H410M H V3",
+ "aliases": [],
+ "maker": "Gigabyte",
+ "versions": [
+  "F6"
+ ],
+ "source": "Gigabyte BIOS F6 (IFR)",
+ "vars": {
+  "SETUP": {
+   "name": "Setup",
+   "guid": "EC87D643-EBA4-4BB5-A1E5-3F3E36B20DA9"
+  },
+  "CPU": {
+   "name": "CpuSetup",
+   "guid": "B08F97FF-E6E8-4193-A997-5E9E9B0ADB32"
+  },
+  "SA": {
+   "name": "SaSetup",
+   "guid": "72C5E28C-7783-43A1-8767-FAD73FCCAFA4"
+  }
+ },
+ "rows": [
+  {
+   "group": "1-RAM",
+   "var": "SETUP",
+   "off": "0AD5",
+   "prompt": "Extreme Memory Profile(X.M.P.)"
+  },
+  {
+   "group": "1-RAM",
+   "var": "SETUP",
+   "off": "0ADF",
+   "prompt": "Memory Enhancement Settings"
+  },
+  {
+   "group": "1-RAM",
+   "var": "SETUP",
+   "off": "0AED",
+   "prompt": "Channel Interleaving"
+  },
+  {
+   "group": "1-RAM",
+   "var": "SETUP",
+   "off": "0AEE",
+   "prompt": "Rank Interleaving"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A30",
+   "prompt": "Intel(R) Turbo Boost Technology"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0AA0",
+   "prompt": "Turbo Power Limits"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A8E",
+   "prompt": "Hyper-Threading Technology"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A99",
+   "prompt": "Intel(R) Speed Shift Technology"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A97",
+   "prompt": "CPU EIST Function"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A8F",
+   "prompt": "C-States Control"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A90",
+   "prompt": "CPU Enhanced Halt(C1E)"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A91",
+   "prompt": "C3 State Support"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A92",
+   "prompt": "C6/C7 State Support"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A93",
+   "prompt": "C8 State Support"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A94",
+   "prompt": "C10 State Support"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A95",
+   "prompt": "Package C State limit"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A9B",
+   "prompt": "Race To Halt (RTH)"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A9A",
+   "prompt": "Energy Efficient Turbo"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A9E",
+   "prompt": "Ring to Core offset (Down Bin)"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0AA1",
+   "prompt": "Frequency Clipping TVB"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0AA2",
+   "prompt": "Voltage reduction initiated TVB"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A96",
+   "prompt": "CPU Thermal Monitor"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A9C",
+   "prompt": "Hardware Prefetcher"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0A9D",
+   "prompt": "Adjacent Cache Line Prefetch"
+  },
+  {
+   "group": "2-CPU",
+   "var": "SETUP",
+   "off": "0E7B",
+   "prompt": "CPU Internal AC/DC Load line"
+  },
+  {
+   "group": "2-CPU",
+   "var": "CPU",
+   "off": "0043",
+   "prompt": "CFG Lock"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "CPU",
+   "off": "00B9",
+   "prompt": "Intel (VMX) Virtualization Technology"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "SA",
+   "off": "00D2",
+   "prompt": "VT-d"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "SETUP",
+   "off": "0011",
+   "prompt": "Security Device Support"
+  },
+  {
+   "group": "4-FACEIT",
+   "var": "SETUP",
+   "off": "0F43",
+   "prompt": "CSM Support"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "003C",
+   "prompt": "Platform Power Management"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "003D",
+   "prompt": "PEG ASPM"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "003E",
+   "prompt": "PCH ASPM"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "003F",
+   "prompt": "DMI ASPM"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0046",
+   "prompt": "Above 4G Decoding"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0F76",
+   "prompt": "Re-Size BAR Support"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0F04",
+   "prompt": "Initial Display Output"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SA",
+   "off": "010D",
+   "prompt": "Internal Graphics"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SA",
+   "off": "0036",
+   "prompt": "RC6(Render Standby)"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0002",
+   "prompt": "Fast Boot"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0F4E",
+   "prompt": "Windows 10 Features"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0EFD",
+   "prompt": "ErP"
+  },
+  {
+   "group": "5-Sistem",
+   "var": "SETUP",
+   "off": "0F80",
+   "prompt": "Power Loading"
+  }
+ ]
+}
