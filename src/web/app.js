@@ -169,8 +169,7 @@ function head() {
     <div class="btns">${btn('again', 'Yenile')}${btn('send', 'Verileri gönder', sendState.st === 'on')}</div></div>`;
 }
 function footer() {
-  const cls = sendState.st === 'on' ? 'on' : sendState.st === 'ok' ? 'ok' : sendState.st === 'bad' ? 'bad' : '';
-  return `<div class="foot"><span class="live ${cls}"></span><span>${esc(sendState.text || 'Yalnız okunur: BIOS\'a hiçbir şey yazılmaz.')}</span></div>`;
+  return `<div class="foot"><span class="live"></span><span>Yalnız okunur: BIOS'a hiçbir şey yazılmaz.</span></div>`;
 }
 function render() {
   if (!R) { loading(); return; }
