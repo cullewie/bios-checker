@@ -14,10 +14,12 @@ A listed setting the IFR does not have (wrong offset or prompt) stops the build.
 import argparse
 import csv
 import json
+import os
 import re
 import sys
 
-GROUPS = {'1-RAM': 'Bellek', '2-CPU': 'İşlemci', '3-Auto': 'Diğer', '4-FACEIT': 'FACEIT', '5-Sistem': 'Sistem'}
+GROUPS = {'1-RAM': 'Bellek', '2-CPU': 'İşlemci', '3-Auto': 'Diğer', '4-FACEIT': 'FACEIT', '5-Sistem': 'Sistem',
+          '6-CBS': 'AMD CBS'}
 
 
 def option_names(text):
@@ -39,6 +41,11 @@ def main():
     ap.add_argument('--out', required=True)
     a = ap.parse_args()
     spec = json.load(open(a.spec, encoding='utf-8'))
+    # "include": other spec files (same folder) whose rows are added; a setting already listed is not added twice
+    for inc in spec.get('include', []):
+        extra = json.load(open(os.path.join(os.path.dirname(a.spec), inc), encoding='utf-8'))
+        have = {(r['var'], r['off'].upper()) for r in spec['rows']}
+        spec['rows'] += [r for r in extra['rows'] if (r['var'], r['off'].upper()) not in have]
 
     sizes = {}
     with open(a.varstores, encoding='utf-8', newline='') as f:

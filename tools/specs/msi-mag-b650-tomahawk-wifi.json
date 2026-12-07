@@ -165,5 +165,8 @@
    "off": "0485",
    "prompt": "Pluton Attribute Control"
   }
+ ],
+ "include": [
+  "amd-cbs-rpl.json"
  ]
 }
