@@ -13,8 +13,8 @@
   },
   {
    "path": "Read-Bios.ps1",
-   "size": 5606,
-   "sha256": "26a62d26f3730c82434e6cf6adbe792f331f12842ba2f218042144136323d8a5"
+   "size": 6546,
+   "sha256": "0dabe4bbbcc3fcbc6f5631e80b8565882cc2ddf0658b0cbc14d766497442269d"
   },
   {
    "path": "Send-Bios.ps1",
@@ -37,6 +37,11 @@
    "sha256": "37996d81f0f3a13e93549f74f722fce25d70b00e93e4a470c34b75d7231bfd1d"
   },
   {
+   "path": "tables/amd-am5-generic.json",
+   "size": 11615,
+   "sha256": "24c4870ea367ba6466c17019d0e6f3b03171a5c35c8b0a9032a792842bb4ff40"
+  },
+  {
    "path": "tables/asus-rog-strix-x870-a-gaming-wifi.json",
    "size": 24134,
    "sha256": "9a5f93b3ca9e1fd99fcc5f078738a1ed1e3944dbd6305932a11a9710c2ee3eca"
@@ -48,8 +53,8 @@
   },
   {
    "path": "web/app.js",
-   "size": 14596,
-   "sha256": "c7f61bb373412ee4530c66b7cd4d9d076622e9cad627fefc4df20fdd6bde3804"
+   "size": 14848,
+   "sha256": "7632b59c31efcbc80cdfdbf0825493a4da7adb960305028eebc5d24091265878"
   },
   {
    "path": "web/cullewie.ico",
@@ -58,8 +63,8 @@
   },
   {
    "path": "web/index.html",
-   "size": 6487,
-   "sha256": "102d68a89962fa1a66c1b8b15f9ea741619d002ca18082a1dce05596c7dedd2e"
+   "size": 6381,
+   "sha256": "051c6247c585900115a72fb1989091463ee5f8124044783b252f1ede1e76cdb8"
   }
  ]
 }

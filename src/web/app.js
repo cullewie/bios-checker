@@ -163,7 +163,7 @@ function render() {
   let body = '';
   if (R.failed) {
     body = `<div class="card empty">${logoShader(72)}<h2>BIOS okunamadı</h2><p>Pencereyi kapatıp yönetici olarak yeniden açın. Yine olmazsa Yenile'ye basın.</p></div>`;
-  } else if (!t) {
+  } else if (!t || (String(t.match).startsWith('generic') && !rows.length)) {
     body = `<div class="card empty">${logoShader(72)}<h2>Bu kart için ayar tablosu yok</h2>
       <p>${esc([R.board?.maker, R.board?.product].filter(Boolean).join(' '))}${R.bios?.version ? ', BIOS ' + esc(R.bios.version) : ''} henüz desteklenmiyor.
       BIOS verisi geliştiriciye gönderilir; bu kartın tablosu eklenince ayarlar burada görünür.</p></div>`;
@@ -171,6 +171,7 @@ function render() {
     body = `<div class="card empty"><h2>BIOS ayarları okunamadı</h2><p>Pencereyi yönetici olarak açın. Ayrıntı geliştiriciye gönderilir.</p></div>`;
   } else {
     let notes = '';
+    if (t.match === 'generic') notes += `<div class="card note info">${INFO}<div>Bu kart için tablo yok. Yalnız AMD ayarları (AMD CBS, AMD Overclocking) genel tabloyla okundu.</div></div>`;
     if (t.match === 'size') notes += `<div class="card note info">${INFO}<div>BIOS ${esc(R.bios.version)} listede yok (${esc(t.versions.join(', '))}). Ayar değişkenlerinin boyutu aynı, bu yüzden aynı yerler okundu. Tuhaf görünen bir değeri BIOS menüsünden doğrula.</div></div>`;
     if (R.missing) notes += `<div class="card note info">${INFO}<div>${R.missing} ayar okunamadı ve listede yok. Ayrıntı geliştiriciye gönderilir.</div></div>`;
     const list = Object.keys(t.groups || {}).map(g => {

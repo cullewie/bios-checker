@@ -1,0 +1,594 @@
+{
+ "schemaVersion": 2,
+ "board": "AMD AM5",
+ "aliases": [],
+ "maker": "AMD",
+ "versions": [],
+ "source": "AMD AGESA settings, same offsets on ASUS X870-A 2604 and MSI B650 TOMAHAWK 1.Q0 (IFR)",
+ "groups": {
+  "1-RAM": "Bellek",
+  "2-CPU": "İşlemci",
+  "3-Auto": "Diğer",
+  "4-FACEIT": "FACEIT",
+  "5-Sistem": "Sistem",
+  "6-CBS": "AMD CBS"
+ },
+ "vars": {
+  "AOD": {
+   "name": "AodSetupRpl",
+   "guid": "{5ED15DC0-EDEF-4161-9151-6014C4CC630C}",
+   "size": 0
+  },
+  "CBS": {
+   "name": "AmdSetupRPL",
+   "guid": "{3A997502-647A-4C82-998E-52EF9486A247}",
+   "size": 0
+  }
+ },
+ "rows": [
+  {
+   "group": "1-RAM",
+   "menu": "DDR and Infinity Fabric Frequency/Timings > Infinity Fabric Frequency and Dividers",
+   "name": "Infinity Fabric Frequency",
+   "var": "AOD",
+   "off": "0094",
+   "size": 2,
+   "fmt": "opt",
+   "names": {
+    "100": "100 MHz",
+    "200": "200 MHz",
+    "333": "333 MHz",
+    "400": "400 MHz",
+    "500": "500 MHz",
+    "533": "533 MHz",
+    "667": "667 MHz",
+    "800": "800 MHz",
+    "933": "933 MHz",
+    "1050": "1050 MHz",
+    "1060": "1060 MHz",
+    "1067": "1067 MHz",
+    "1100": "1100 MHz",
+    "1120": "1120 MHz",
+    "1143": "1143 MHz",
+    "1200": "1200 MHz",
+    "1250": "1250 MHz",
+    "1257": "1257 MHz",
+    "1280": "1280 MHz",
+    "1300": "1300 MHz",
+    "1320": "1320 MHz",
+    "1333": "1333 MHz",
+    "1367": "1367 MHz",
+    "1371": "1371 MHz",
+    "1400": "1400 MHz",
+    "1433": "1433 MHz",
+    "1440": "1440 MHz",
+    "1467": "1467 MHz",
+    "1485": "1485 MHz",
+    "1500": "1500 MHz",
+    "1533": "1533 MHz",
+    "1560": "1560 MHz",
+    "1567": "1567 MHz",
+    "1600": "1600 MHz",
+    "1633": "1633 MHz",
+    "1650": "1650 MHz",
+    "1680": "1680 MHz",
+    "1700": "1700 MHz",
+    "1733": "1733 MHz",
+    "1750": "1750 MHz",
+    "1760": "1760 MHz",
+    "1767": "1767 MHz",
+    "1800": "1800 MHz",
+    "1833": "1833 MHz",
+    "1867": "1867 MHz",
+    "1900": "1900 MHz",
+    "1920": "1920 MHz",
+    "1933": "1933 MHz",
+    "1950": "1950 MHz",
+    "1960": "1960 MHz",
+    "1967": "1967 MHz",
+    "2000": "2000 MHz",
+    "2033": "2033 MHz",
+    "2067": "2067 MHz",
+    "2100": "2100 MHz",
+    "2133": "2133 MHz",
+    "2167": "2167 MHz",
+    "2200": "2200 MHz",
+    "2233": "2233 MHz",
+    "2267": "2267 MHz",
+    "2300": "2300 MHz",
+    "2333": "2333 MHz",
+    "2367": "2367 MHz",
+    "2400": "2400 MHz",
+    "2433": "2433 MHz",
+    "2467": "2467 MHz",
+    "2500": "2500 MHz",
+    "2550": "2550 MHz",
+    "2600": "2600 MHz",
+    "2650": "2650 MHz",
+    "2700": "2700 MHz",
+    "2750": "2750 MHz",
+    "2800": "2800 MHz",
+    "2850": "2850 MHz",
+    "2900": "2900 MHz",
+    "2950": "2950 MHz",
+    "3000": "3000 MHz",
+    "65535": "Auto"
+   }
+  },
+  {
+   "group": "1-RAM",
+   "menu": "DDR and Infinity Fabric Frequency/Timings > Infinity Fabric Frequency and Dividers",
+   "name": "UCLK DIV1 MODE",
+   "var": "AOD",
+   "off": "0096",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "UCLK=MEMCLK/2",
+    "1": "UCLK=MEMCLK",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "1-RAM",
+   "menu": "DDR Options > DDR Memory Features",
+   "name": "Memory Context Restore",
+   "var": "CBS",
+   "off": "026C",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "1-RAM",
+   "menu": "DDR Controller Configuration > DDR Power Options",
+   "name": "Power Down Enable",
+   "var": "AOD",
+   "off": "0093",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "1-RAM",
+   "menu": "DDR and Infinity Fabric Frequency/Timings > DDR Options",
+   "name": "DDR5 Nitro Mode",
+   "var": "AOD",
+   "off": "01B2",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disable",
+    "1": "Enable",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "AMD Overclocking > Precision Boost Overdrive",
+   "name": "Precision Boost Overdrive",
+   "var": "AOD",
+   "off": "009A",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disable",
+    "1": "Enabled",
+    "2": "Advanced",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "AMD Overclocking > Precision Boost Overdrive",
+   "name": "PBO Limits",
+   "var": "AOD",
+   "off": "009B",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disable",
+    "1": "Motherboard",
+    "2": "Manual",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "AMD Overclocking > Precision Boost Overdrive",
+   "name": "CPU Boost Clock Override",
+   "var": "AOD",
+   "off": "00AD",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled (Positive)",
+    "2": "Enabled (Negative)"
+   }
+  },
+  {
+   "group": "2-CPU",
+   "menu": "AMD Overclocking > Precision Boost Overdrive",
+   "name": "Max CPU Boost Clock Override(+)",
+   "var": "AOD",
+   "off": "00AE",
+   "size": 1,
+   "fmt": "plusmhz"
+  },
+  {
+   "group": "2-CPU",
+   "menu": "Precision Boost Overdrive > Curve Optimizer",
+   "name": "Curve Optimizer",
+   "var": "AOD",
+   "off": "00B6",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disable",
+    "1": "All Cores",
+    "2": "Per Core",
+    "3": "Per CCD"
+   }
+  },
+  {
+   "group": "3-Auto",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "Global C-state Control",
+   "var": "CBS",
+   "off": "0029",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "3-Auto",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "Power Supply Idle Control",
+   "var": "CBS",
+   "off": "02DE",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Typical Current Idle",
+    "1": "Low Current Idle",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "3-Auto",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "Latency Under Load (LUL)",
+   "var": "CBS",
+   "off": "03DE",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Enabled",
+    "1": "Disabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "3-Auto",
+   "menu": "CPU Common Options > Thread Enablement",
+   "name": "SMT Control",
+   "var": "CBS",
+   "off": "0035",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disable",
+    "1": "Auto"
+   }
+  },
+  {
+   "group": "4-FACEIT",
+   "menu": "AMD CBS > NBIO Common Options",
+   "name": "IOMMU",
+   "var": "CBS",
+   "off": "003D",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "15": "Auto"
+   }
+  },
+  {
+   "group": "5-Sistem",
+   "menu": "AMD CBS > SOC Miscellaneous Control",
+   "name": "Pluton Attribute Control",
+   "var": "CBS",
+   "off": "0485",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "Platform First Error Handling",
+   "var": "CBS",
+   "off": "0027",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "ACPI _CST C1 Declaration",
+   "var": "CBS",
+   "off": "002E",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "MCA error thresh enable",
+   "var": "CBS",
+   "off": "002F",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "False",
+    "1": "True",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "SMU and PSP Debug Mode",
+   "var": "CBS",
+   "off": "0032",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "PPIN Opt-in",
+   "var": "CBS",
+   "off": "0033",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "SNP Memory (RMP Table) Coverage",
+   "var": "CBS",
+   "off": "00B3",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "2": "Custom",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "SMEE",
+   "var": "CBS",
+   "off": "00B8",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disable",
+    "1": "Enable",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "Log Transparent Errors",
+   "var": "CBS",
+   "off": "0372",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "AVX512",
+   "var": "CBS",
+   "off": "0373",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "MONITOR and MWAIT disable",
+   "var": "CBS",
+   "off": "0374",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "CPU Speculative Store Modes",
+   "var": "CBS",
+   "off": "0376",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Blanced",
+    "1": "More Speculative",
+    "2": "Less Speculative",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > CPU Common Options",
+   "name": "SVM Enable",
+   "var": "CBS",
+   "off": "0378",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > DF Common Options",
+   "name": "Disable DF to external downstream IP Sync Flood Propagation",
+   "var": "CBS",
+   "off": "0039",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Sync flood enabled",
+    "1": "Sync flood disabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > DF Common Options",
+   "name": "Disable DF sync flood propagation",
+   "var": "CBS",
+   "off": "003A",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Sync flood enabled",
+    "1": "Sync flood disabled",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > DF Common Options",
+   "name": "Freeze DF module queues on error",
+   "var": "CBS",
+   "off": "003B",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "3": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "AMD CBS > DF Common Options",
+   "name": "DF Cstates",
+   "var": "CBS",
+   "off": "003C",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "DF Common Options > ACPI",
+   "name": "ACPI SRAT L3 Cache As NUMA Domain",
+   "var": "CBS",
+   "off": "01C6",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "255": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "DF Common Options > Memory Addressing",
+   "name": "Memory interleaving",
+   "var": "CBS",
+   "off": "0036",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "7": "Auto"
+   }
+  },
+  {
+   "group": "6-CBS",
+   "menu": "DF Common Options > Memory Addressing",
+   "name": "DRAM map inversion",
+   "var": "CBS",
+   "off": "0038",
+   "size": 1,
+   "fmt": "opt",
+   "names": {
+    "0": "Disabled",
+    "1": "Enabled",
+    "3": "Auto"
+   }
+  }
+ ],
+ "generic": true
+}

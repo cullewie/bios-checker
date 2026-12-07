@@ -32,10 +32,15 @@ $tables = @(foreach ($f in @(Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot
     try { [IO.File]::ReadAllText($f.FullName, $utf8) | ConvertFrom-Json } catch { $errors.Add("table $($f.Name): $($_.Exception.Message)") }
 })
 # a table names the board as WMI gives it ("board"), and other forms the same board is reported in ("aliases")
-$table = $tables | Where-Object { $_.board -eq $product -or @($_.aliases) -contains $product } | Select-Object -First 1
+$table = $tables | Where-Object { -not $_.generic -and ($_.board -eq $product -or @($_.aliases) -contains $product) } | Select-Object -First 1
 $match = 'none'
 if ($table) { $match = if (@($table.versions) -contains $version) { 'exact' } else { 'size' } }
-elseif ($product) { $errors.Add("no table for board '$product' (BIOS $version)") }
+else {
+    if ($product) { $errors.Add("no table for board '$product' (BIOS $version)") }
+    # no table of its own: the AMD settings (AGESA variables, the same on every AM5 board seen so far) are read
+    $table = $tables | Where-Object { $_.generic } | Select-Object -First 1
+    if ($table) { $match = 'generic' }
+}
 
 # ---------- the settings (UEFI NVRAM) ----------
 $data = @{}
@@ -49,7 +54,8 @@ if ($table) {
             try {
                 $b = Read-Nvram ([string]$v.name) ([string]$v.guid)
                 # another size: another layout, so the table's offsets do not hold for it
-                if ($b.Length -ne [int]$v.size) { $errors.Add("bios $($v.name): size $($b.Length), table $($v.size) (BIOS $version)") }
+                # size 0 (the generic table): any size; a check of the values below stands in for it
+                if ([int]$v.size -ne 0 -and $b.Length -ne [int]$v.size) { $errors.Add("bios $($v.name): size $($b.Length), table $($v.size) (BIOS $version)") }
                 else { $data[$p.Name] = $b }
             }
             catch { $errors.Add("bios $($v.name): $($_.Exception.Message)") }
@@ -66,6 +72,15 @@ if ($table) {
         foreach ($q in $r.PSObject.Properties) { $row[$q.Name] = $q.Value }
         $row['raw'] = $raw
         $rows.Add($row)
+    }
+    # the generic table on a BIOS whose layout differs: most values are not one of the setting's options
+    if ($match -eq 'generic') {
+        $named = @($rows | Where-Object { $_['names'] })
+        $odd = @($named | Where-Object { -not ($_['names'].PSObject.Properties.Name -contains [string]$_['raw']) })
+        if ($named.Count -and $odd.Count * 3 -gt $named.Count) {
+            $errors.Add("generic table: $($odd.Count) of $($named.Count) values are not known options; not shown")
+            $rows.Clear(); $match = 'generic-bad'
+        }
     }
 }
 
