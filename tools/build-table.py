@@ -3,11 +3,11 @@
 their options. The page shows each setting's current value; there are no target values.
 
 Inputs:
-  --list   the settings to show, a CSV in the cs2-bios-settings format (config/bios-target-2503.csv). Only the columns
+  --list   the settings to show, a CSV like cullewie/cs2bench's scripts/check/bios-target-2503.csv. Only the columns
            Grup, Menu, Ayar, Degisken, Ofset, Bayt and Hedef (to tell the value format) are used.
   --ifr    the option names, a TSV from the BIOS file's IFR (BiosIfr.cs output, ifr_all.tsv: Prompt, VarStore,
            OffsetHex, Options). Only the options of the listed settings go into the table.
-  --state  optional, a BIOS state dump (data/bios-final-state.csv): names it saw, for settings the IFR lacks.
+  --state  optional, a BIOS state dump (cs2bench's data/bios-final-state.csv): names it saw, for settings the IFR lacks.
 
   python3 tools/build-table.py --list bios-target-2503.csv --ifr ifr_all.tsv [--state bios-final-state.csv] \
       --board "ROG STRIX X870-A GAMING WIFI" --maker ASUS --versions 2503,2604 --out src/tables/x.json
@@ -75,7 +75,7 @@ def main():
     ap.add_argument('--board', required=True)
     ap.add_argument('--maker', required=True)
     ap.add_argument('--versions', required=True)
-    ap.add_argument('--source', default='cullewie/cs2-bios-settings')
+    ap.add_argument('--source', default='cullewie/cs2bench')
     ap.add_argument('--out', required=True)
     a = ap.parse_args()
     variables = VARS[a.board]

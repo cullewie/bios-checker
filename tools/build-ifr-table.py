@@ -3,7 +3,7 @@
 
 The spec (tools/specs/<board>.json) lists the settings to read: group, UEFI variable (as an alias defined in the spec's
 "vars": variable name and GUID), offset, and optionally the shown name and value format. The IFR (BiosIfr.cs output
-from cs2-bios-settings scripts/bios: ifr_all.tsv and varstores.tsv) gives each setting's size and option names, and
+in tools/ifr: ifr_all.tsv and varstores.tsv) gives each setting's size and option names, and
 each variable's size. Only the listed settings go into the table, not the IFR.
 
   python3 tools/build-ifr-table.py --spec tools/specs/x.json --ifr out/ifr_all.tsv --varstores out/varstores.tsv \\
