@@ -1,4 +1,4 @@
-# cullewie's BIOS checker
+<p align="center"><img src="img/banner.webp" width="900" alt="cullewie's BIOS checker"></p>
 
 BIOS ayarlarını okur ve şu anki değerlerini gösterir. Yalnız okur: BIOS'a hiçbir şey yazmaz.
 
