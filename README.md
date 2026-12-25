@@ -14,8 +14,6 @@ iwr https://raw.githubusercontent.com/cullewie/bios-checker/main/IWR.ps1 -useb |
 
 Pencere açılır ve Başlat menüsüne **cullewie's BIOS checker** eklenir. Bir ayara tıklayınca BIOS menüsündeki yeri görünür.
 
-Pencere açılınca BIOS verisi ve donanım bilgisi geliştiriciye gönderilir; bilgisayar ve kullanıcı adı gizlenir. Kapatmak için `C:\ProgramData\Cullewie\no-upload` dosyasını oluştur.
-
 ## Desteklenen kartlar
 
 | Anakart | BIOS | Ayar | Kapsam |
